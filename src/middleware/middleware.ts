@@ -2,13 +2,30 @@ import type { NextFunction, Request, Response } from "express";
 import { logger } from "../utils/logger.ts";
 import { config } from "../services/configService.ts";
 
+const statusColor = (status: number): number => (status >= 500 ? 31 : status >= 400 ? 33 : status >= 300 ? 36 : 32);
+const shortUrl = (req: Request): string => {
+    const [path, search = ""] = req.originalUrl.split("?");
+    const query = new URLSearchParams(search);
+    query.delete("accountId");
+    query.delete("nonce");
+    const rest = query.toString();
+    return path + (rest ? `?${rest}` : "");
+}; // accountId and nonce are on nearly every request, so they are left out of the log line.
+
 export const requestLogger = (req: Request, res: Response, next: NextFunction): void => {
-    const start = Date.now();
+    const start = process.hrtime.bigint();
     res.on("finish", () => {
-        logger.debug(`${req.method} ${req.originalUrl} -> ${res.statusCode} (${Date.now() - start} ms)`);
+        const ms = Math.round(Number(process.hrtime.bigint() - start) / 1e6);
+        const status = `\x1b[${statusColor(res.statusCode)}m${res.statusCode}\x1b[39m`;
+        logger.http(`${req.method} ${shortUrl(req)} ${status} ${ms} ms`);
     });
     if (config.logRequestBodies && Buffer.isBuffer(req.body) && req.body.length) {
-        logger.debug(`body of ${req.path}: ${req.body.toString("utf8").slice(0, 2000)}`);
+        const text = req.body.toString("utf8");
+        try {
+            logger.debug(`body of ${req.path}:`, JSON.parse(text));
+        } catch {
+            logger.debug(`body of ${req.path}: ${text.slice(0, 2000)}`);
+        }
     }
     next();
 };

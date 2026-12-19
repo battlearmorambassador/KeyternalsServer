@@ -106,6 +106,8 @@ export const notifyResultController: RequestHandler = async (req, res) => {
         ok(res);
         return;
     } // Prevents XP from being added twice for the same match.
+    const gameLog = field(body, "GameLog");
+    logger.debug("match report:", Array.isArray(gameLog) ? { ...(body as object), GameLog: `${gameLog.length} entries` } : body);
     const { xp, medals } = computeXp(body, accountId, gameResult);
     game.finished = new Date();
     game.gameResult = gameResult;

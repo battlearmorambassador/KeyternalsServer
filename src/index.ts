@@ -31,12 +31,15 @@ if (typeof mongodUri != "string") {
 
 try {
     await mongoose.connect(mongodUri);
-    logger.info("Connected to MongoDB");
+    const { version } = await mongoose.connection.db!.admin().serverInfo();
+    logger.info(`Connected to MongoDB v${String(version)}`);
 } catch (e) {
     logger.error(`Failed to connect to MongoDB: ${(e as Error).message}`);
     process.exit(1);
 }
 
 http.createServer(app).listen(config.httpPort, config.bindAddress, () => {
-    logger.info(`Keyternals listening on http://${config.bindAddress}:${config.httpPort} (config: ${configPath})`);
+    logger.info(`Server started on ${config.bindAddress}:${config.httpPort}`);
+    logger.info(`Access the WebUI in your browser at http://localhost${config.httpPort == 80 ? "" : `:${config.httpPort}`}`);
+    logger.info(`Using config: ${configPath}`);
 });
