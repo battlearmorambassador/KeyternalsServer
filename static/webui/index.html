@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyternals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <span class="brand">Keyternals</span>
+  <nav class="tabs bar-center" id="tabs" hidden>
+    <button data-tab="inventory" class="on">Inventory</button>
+    <button data-tab="add">Add items</button>
+    <button data-tab="packs">Packs</button>
+    <button data-tab="server">Server</button>
+  </nav>
+  <div class="tabs bar-right" id="who" hidden>
+    <span class="muted small" id="who-name"></span>
+    <button class="btn" id="logout">Log out</button>
+  </div>
+</header>
+<main>
+  <section id="login-view" hidden>
+    <h1>Log in</h1>
+    <p class="muted">Use the email and password you log into the game with.</p>
+    <form id="login" class="box form">
+      <label>Email<input class="input" name="email" autocomplete="username" required></label>
+      <label>Password<input class="input" name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn btn-primary">Log in</button>
+      <p class="err" id="login-err"></p>
+    </form>
+  </section>
+
+  <section id="inventory" class="view" hidden>
+    <h1>Inventory</h1>
+    <form id="stats" class="box form row">
+      <label>Display name<input class="input" name="DisplayName"></label>
+      <label>Credits<input class="input" name="gameCredits" type="number" min="0"></label>
+      <label>XP<input class="input" name="playerXP" type="number" min="0"></label>
+      <button class="btn btn-primary">Save</button>
+    </form>
+    <div class="toolbar">
+      <input class="input" id="inv-search" placeholder="Search">
+      <button class="btn" id="inv-remove">Remove selected</button>
+    </div>
+    <div id="inv-list" class="list"></div>
+  </section>
+
+  <section id="add" class="view" hidden>
+    <h1>Add items</h1>
+    <div class="toolbar">
+      <input class="input" id="add-search" placeholder="Search">
+      <select class="input" id="add-category"></select>
+      <select class="input" id="add-quality">
+        <option value="0">Quality 0</option>
+        <option value="1">Quality 1</option>
+        <option value="2">Quality 2</option>
+        <option value="3">Quality 3</option>
+      </select>
+    </div>
+    <div class="toolbar">
+      <button class="btn btn-primary" id="add-selected">Add selected</button>
+      <button class="btn" id="add-shown">Add all shown</button>
+    </div>
+    <div id="add-list" class="list"></div>
+  </section>
+
+  <section id="packs" class="view" hidden>
+    <h1>Packs</h1>
+    <p class="muted">Grants a SKU the same way a store purchase or board reward does, without spending credits. Packs and choices show up in game to open.</p>
+    <form id="pack" class="toolbar">
+      <select class="input" id="pack-sku"></select>
+      <button class="btn btn-primary">Grant</button>
+    </form>
+  </section>
+
+  <section id="server" class="view" hidden>
+    <h1>Server</h1>
+    <form id="config" class="box form">
+      <label class="check"><input type="checkbox" name="infiniteGameCredits"> Infinite credits in the store</label>
+      <label class="check"><input type="checkbox" name="autoCreateAccount"> Create accounts on first login</label>
+      <label>Starting credits for new accounts<input class="input" name="startingGameCredits" type="number" min="0"></label>
+      <button class="btn btn-primary">Save</button>
+    </form>
+  </section>
+
+  <p class="muted small" id="hint" hidden>The game picks up changes the next time it syncs the inventory. Reopen the menu or log in again.</p>
+</main>
+<div id="toast" hidden></div>
+<script src="whirlpool-js.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

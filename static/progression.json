@@ -1,0 +1,3002 @@
+[
+  {
+    "board": 0,
+    "id": 0,
+    "xp": 0,
+    "sku": "/Keystone/Skus/ProgressionRewards/NewAccountWinterDreadChoice"
+  },
+  {
+    "board": 0,
+    "id": 1,
+    "xp": 1500,
+    "sku": "/Keystone/Skus/ProgressionRewards/NewAccountRayBristleChoice"
+  },
+  {
+    "board": 0,
+    "id": 2,
+    "xp": 1500,
+    "sku": "/Keystone/Skus/ProgressionRewards/NewAccountNauticaNode"
+  },
+  {
+    "board": 0,
+    "id": 3,
+    "xp": 2500,
+    "sku": "/Keystone/Skus/ProgressionRewards/NewAccountNodeThree"
+  },
+  {
+    "board": 0,
+    "id": 4,
+    "xp": 2500,
+    "sku": "/Keystone/Skus/ProgressionRewards/LoginBoosterNode"
+  },
+  {
+    "board": 0,
+    "id": 5,
+    "xp": 2800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 0,
+    "id": 6,
+    "xp": 2800,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 7,
+    "xp": 3000,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 8,
+    "xp": 3000,
+    "sku": "/Keystone/Skus/ProgressionRewards/NewAccountChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 9,
+    "xp": 3500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 0,
+    "id": 10,
+    "xp": 3500,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 11,
+    "xp": 3500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 0,
+    "id": 12,
+    "xp": 3800,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 13,
+    "xp": 3800,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 14,
+    "xp": 4200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuLCardPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 16,
+    "xp": 5500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 0,
+    "id": 18,
+    "xp": 6000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 0,
+    "id": 19,
+    "xp": 6400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 21,
+    "xp": 6800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 24,
+    "xp": 7800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 0,
+    "id": 25,
+    "xp": 8500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 27,
+    "xp": 9000,
+    "sku": "/Keystone/Skus/ProgressionRewards/NewAccountChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 29,
+    "xp": 9000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 0,
+    "id": 30,
+    "xp": 9800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 0,
+    "id": 33,
+    "xp": 10200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 0,
+    "id": 35,
+    "xp": 11000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 0,
+    "id": 36,
+    "xp": 11000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 37,
+    "xp": 11000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 40,
+    "xp": 12000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 0,
+    "id": 41,
+    "xp": 13000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 0,
+    "id": 43,
+    "xp": 13000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 46,
+    "xp": 15200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 0,
+    "id": 47,
+    "xp": 15500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 0,
+    "id": 48,
+    "xp": 16000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 0,
+    "id": 50,
+    "xp": 16000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 0,
+    "id": 51,
+    "xp": 17500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuLoreNodeOne"
+  },
+  {
+    "board": 0,
+    "id": 52,
+    "xp": 17500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 53,
+    "xp": 18500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 54,
+    "xp": 19800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 0,
+    "id": 55,
+    "xp": 20000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 1,
+    "id": 1,
+    "xp": 40000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 1,
+    "id": 2,
+    "xp": 40400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 1,
+    "id": 4,
+    "xp": 40400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 1,
+    "id": 6,
+    "xp": 40400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 1,
+    "id": 7,
+    "xp": 40400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 1,
+    "id": 8,
+    "xp": 40400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 1,
+    "id": 9,
+    "xp": 41400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 1,
+    "id": 10,
+    "xp": 41400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 12,
+    "xp": 41400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 1,
+    "id": 14,
+    "xp": 41400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 1,
+    "id": 16,
+    "xp": 41400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 1,
+    "id": 17,
+    "xp": 41400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 1,
+    "id": 18,
+    "xp": 41200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 20,
+    "xp": 42200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperHeroPackNode"
+  },
+  {
+    "board": 1,
+    "id": 22,
+    "xp": 42400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 1,
+    "id": 23,
+    "xp": 42400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 1,
+    "id": 24,
+    "xp": 42400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 1,
+    "id": 25,
+    "xp": 42400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 28,
+    "xp": 42400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 1,
+    "id": 30,
+    "xp": 43800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 1,
+    "id": 31,
+    "xp": 43200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 32,
+    "xp": 43400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 34,
+    "xp": 43000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 1,
+    "id": 35,
+    "xp": 43200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 1,
+    "id": 37,
+    "xp": 43800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 1,
+    "id": 38,
+    "xp": 43400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 1,
+    "id": 39,
+    "xp": 44400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 40,
+    "xp": 44400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuLoreNodeOne"
+  },
+  {
+    "board": 1,
+    "id": 42,
+    "xp": 44400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 1,
+    "id": 43,
+    "xp": 44200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 46,
+    "xp": 44400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 1,
+    "id": 47,
+    "xp": 44400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 1,
+    "id": 48,
+    "xp": 45400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 1,
+    "id": 50,
+    "xp": 45400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 1,
+    "id": 51,
+    "xp": 45400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 1,
+    "id": 52,
+    "xp": 45400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 2,
+    "id": 1,
+    "xp": 70800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 2,
+    "id": 2,
+    "xp": 70800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 4,
+    "xp": 70800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 6,
+    "xp": 70800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 2,
+    "id": 7,
+    "xp": 70800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 2,
+    "id": 8,
+    "xp": 70800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 10,
+    "xp": 73800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 11,
+    "xp": 73800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 12,
+    "xp": 73800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 2,
+    "id": 14,
+    "xp": 73800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 2,
+    "id": 15,
+    "xp": 73800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 2,
+    "id": 16,
+    "xp": 73800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 17,
+    "xp": 73600,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 20,
+    "xp": 73400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 22,
+    "xp": 73800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 23,
+    "xp": 65800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 2,
+    "id": 24,
+    "xp": 65800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 2,
+    "id": 25,
+    "xp": 66200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 2,
+    "id": 26,
+    "xp": 67600,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 27,
+    "xp": 65800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 30,
+    "xp": 71400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 2,
+    "id": 31,
+    "xp": 71600,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 2,
+    "id": 33,
+    "xp": 71400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 34,
+    "xp": 67800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 2,
+    "id": 35,
+    "xp": 65800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 37,
+    "xp": 65400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 2,
+    "id": 38,
+    "xp": 73600,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 41,
+    "xp": 68600,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 42,
+    "xp": 65800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 2,
+    "id": 43,
+    "xp": 65800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 44,
+    "xp": 67800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 2,
+    "id": 46,
+    "xp": 66200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 2,
+    "id": 47,
+    "xp": 65800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 2,
+    "id": 49,
+    "xp": 73400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 50,
+    "xp": 45400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 2,
+    "id": 51,
+    "xp": 70400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 2,
+    "id": 53,
+    "xp": 71900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 2,
+    "id": 54,
+    "xp": 74800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 3,
+    "id": 1,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 3,
+    "id": 2,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 4,
+    "xp": 105700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 6,
+    "xp": 105700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 3,
+    "id": 7,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 8,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 3,
+    "id": 9,
+    "xp": 103700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 10,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 12,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 3,
+    "id": 14,
+    "xp": 104900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 3,
+    "id": 16,
+    "xp": 105700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 3,
+    "id": 17,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 18,
+    "xp": 105100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 20,
+    "xp": 104900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 22,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 23,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 3,
+    "id": 24,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 27,
+    "xp": 104900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 3,
+    "id": 29,
+    "xp": 105500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 3,
+    "id": 30,
+    "xp": 105100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 31,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 34,
+    "xp": 105100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 3,
+    "id": 35,
+    "xp": 105100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 37,
+    "xp": 105500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 38,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 3,
+    "id": 39,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 3,
+    "id": 40,
+    "xp": 103300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 3,
+    "id": 42,
+    "xp": 104900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 3,
+    "id": 43,
+    "xp": 105100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 46,
+    "xp": 104900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 47,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 48,
+    "xp": 103300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 49,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 3,
+    "id": 51,
+    "xp": 100900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 3,
+    "id": 52,
+    "xp": 97300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 3,
+    "id": 54,
+    "xp": 104300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 3,
+    "id": 55,
+    "xp": 102600,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 3,
+    "id": 56,
+    "xp": 105900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 3,
+    "id": 58,
+    "xp": 105300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 4,
+    "id": 1,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 4,
+    "id": 2,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 4,
+    "id": 3,
+    "xp": 135900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 5,
+    "xp": 136700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 4,
+    "id": 6,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 7,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 4,
+    "id": 9,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 4,
+    "id": 10,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 4,
+    "id": 13,
+    "xp": 136700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 4,
+    "id": 15,
+    "xp": 125900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 4,
+    "id": 16,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 4,
+    "id": 17,
+    "xp": 136100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 20,
+    "xp": 135900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 4,
+    "id": 21,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 4,
+    "id": 22,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 23,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 4,
+    "id": 25,
+    "xp": 135900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 4,
+    "id": 27,
+    "xp": 136500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 4,
+    "id": 28,
+    "xp": 136100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 29,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 32,
+    "xp": 136400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 4,
+    "id": 33,
+    "xp": 136100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 4,
+    "id": 35,
+    "xp": 135900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 4,
+    "id": 36,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 4,
+    "id": 37,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 39,
+    "xp": 135900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 4,
+    "id": 41,
+    "xp": 136700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 43,
+    "xp": 136700,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 44,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 4,
+    "id": 45,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 4,
+    "id": 46,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 4,
+    "id": 47,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 4,
+    "id": 48,
+    "xp": 136300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterGoldGamePiece"
+  },
+  {
+    "board": 5,
+    "id": 1,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 2,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 5,
+    "id": 4,
+    "xp": 166700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 6,
+    "xp": 168500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 5,
+    "id": 7,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 8,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 5,
+    "id": 9,
+    "xp": 166900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 5,
+    "id": 10,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 12,
+    "xp": 167500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 5,
+    "id": 14,
+    "xp": 167500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 5,
+    "id": 15,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 5,
+    "id": 16,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 5,
+    "id": 17,
+    "xp": 166900,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 20,
+    "xp": 166900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 5,
+    "id": 22,
+    "xp": 166700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 5,
+    "id": 23,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 5,
+    "id": 24,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 25,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 5,
+    "id": 26,
+    "xp": 167300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 5,
+    "id": 28,
+    "xp": 168900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 5,
+    "id": 29,
+    "xp": 166900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 32,
+    "xp": 167200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 5,
+    "id": 33,
+    "xp": 166900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 5,
+    "id": 35,
+    "xp": 167500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 5,
+    "id": 36,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 5,
+    "id": 37,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 39,
+    "xp": 167500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 5,
+    "id": 40,
+    "xp": 166900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 43,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 5,
+    "id": 44,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 5,
+    "id": 45,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 5,
+    "id": 46,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 5,
+    "id": 47,
+    "xp": 167100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 6,
+    "id": 1,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 6,
+    "id": 2,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 6,
+    "id": 3,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 4,
+    "xp": 198900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 6,
+    "id": 7,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 8,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 6,
+    "id": 9,
+    "xp": 199700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 6,
+    "id": 10,
+    "xp": 199700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 12,
+    "xp": 199100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 6,
+    "id": 14,
+    "xp": 198900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 6,
+    "id": 16,
+    "xp": 199100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 6,
+    "id": 17,
+    "xp": 200300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 6,
+    "id": 18,
+    "xp": 199100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 6,
+    "id": 19,
+    "xp": 199100,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 21,
+    "xp": 199700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 6,
+    "id": 22,
+    "xp": 198300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 6,
+    "id": 23,
+    "xp": 198300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 26,
+    "xp": 198300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 6,
+    "id": 28,
+    "xp": 199100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 6,
+    "id": 29,
+    "xp": 199100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 31,
+    "xp": 199700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 6,
+    "id": 32,
+    "xp": 200100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 6,
+    "id": 33,
+    "xp": 199500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 6,
+    "id": 34,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 6,
+    "id": 35,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 37,
+    "xp": 199700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 6,
+    "id": 38,
+    "xp": 199100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 40,
+    "xp": 199900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 6,
+    "id": 41,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 6,
+    "id": 42,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 6,
+    "id": 44,
+    "xp": 200300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 6,
+    "id": 46,
+    "xp": 199300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 7,
+    "id": 1,
+    "xp": 233100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 2,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 7,
+    "id": 3,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 7,
+    "id": 5,
+    "xp": 231100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 7,
+    "id": 6,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 7,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 7,
+    "id": 8,
+    "xp": 229100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 7,
+    "id": 9,
+    "xp": 229700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 11,
+    "xp": 232100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 7,
+    "id": 12,
+    "xp": 230100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 7,
+    "id": 14,
+    "xp": 223300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 7,
+    "id": 15,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 7,
+    "id": 16,
+    "xp": 229500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 19,
+    "xp": 231100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 7,
+    "id": 20,
+    "xp": 231100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 7,
+    "id": 21,
+    "xp": 229700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 7,
+    "id": 22,
+    "xp": 228700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 24,
+    "xp": 230900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 7,
+    "id": 27,
+    "xp": 231100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 7,
+    "id": 28,
+    "xp": 231500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 30,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 7,
+    "id": 31,
+    "xp": 231100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 7,
+    "id": 32,
+    "xp": 229700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperHeroPackNode"
+  },
+  {
+    "board": 7,
+    "id": 33,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 7,
+    "id": 34,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 35,
+    "xp": 229700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 7,
+    "id": 38,
+    "xp": 231100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 7,
+    "id": 41,
+    "xp": 230500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 42,
+    "xp": 233100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 7,
+    "id": 43,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 7,
+    "id": 44,
+    "xp": 231700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 7,
+    "id": 45,
+    "xp": 230700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 7,
+    "id": 46,
+    "xp": 231200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 7,
+    "id": 47,
+    "xp": 231000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 8,
+    "id": 1,
+    "xp": 262500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 8,
+    "id": 2,
+    "xp": 261500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 4,
+    "xp": 262900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 6,
+    "xp": 263100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 8,
+    "id": 8,
+    "xp": 262900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 9,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 8,
+    "id": 10,
+    "xp": 262500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 11,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 13,
+    "xp": 263700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 8,
+    "id": 14,
+    "xp": 261900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 8,
+    "id": 17,
+    "xp": 262900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 8,
+    "id": 18,
+    "xp": 260500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 19,
+    "xp": 264300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 20,
+    "xp": 263900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 8,
+    "id": 22,
+    "xp": 261900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 23,
+    "xp": 263100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 8,
+    "id": 24,
+    "xp": 264500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 27,
+    "xp": 263900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 8,
+    "id": 31,
+    "xp": 261900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 8,
+    "id": 32,
+    "xp": 263300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 33,
+    "xp": 265500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 8,
+    "id": 34,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 8,
+    "id": 36,
+    "xp": 263300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 39,
+    "xp": 263700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 40,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 8,
+    "id": 42,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 44,
+    "xp": 263300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 45,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 8,
+    "id": 46,
+    "xp": 263300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 49,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 50,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 51,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 8,
+    "id": 54,
+    "xp": 262900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 8,
+    "id": 55,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 8,
+    "id": 56,
+    "xp": 261900,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 59,
+    "xp": 263100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 8,
+    "id": 61,
+    "xp": 263100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 8,
+    "id": 62,
+    "xp": 263900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 8,
+    "id": 64,
+    "xp": 263500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 65,
+    "xp": 263100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 8,
+    "id": 66,
+    "xp": 264500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 9,
+    "id": 1,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 9,
+    "id": 2,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 9,
+    "id": 4,
+    "xp": 296300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 5,
+    "xp": 297300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 9,
+    "id": 6,
+    "xp": 294900,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 7,
+    "xp": 293900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 9,
+    "id": 8,
+    "xp": 295700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 9,
+    "id": 9,
+    "xp": 292900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 11,
+    "xp": 293900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 9,
+    "id": 12,
+    "xp": 296300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 9,
+    "id": 14,
+    "xp": 296300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 9,
+    "id": 15,
+    "xp": 292900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 9,
+    "id": 16,
+    "xp": 295700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 18,
+    "xp": 294300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 9,
+    "id": 20,
+    "xp": 296100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 9,
+    "id": 21,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 9,
+    "id": 23,
+    "xp": 296300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 24,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 9,
+    "id": 25,
+    "xp": 296300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 9,
+    "id": 27,
+    "xp": 296100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 9,
+    "id": 28,
+    "xp": 295700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 29,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 32,
+    "xp": 297300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 9,
+    "id": 33,
+    "xp": 294700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 9,
+    "id": 34,
+    "xp": 294100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 9,
+    "id": 35,
+    "xp": 289900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 9,
+    "id": 36,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 37,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 9,
+    "id": 38,
+    "xp": 296300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 9,
+    "id": 39,
+    "xp": 295700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 42,
+    "xp": 294300,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 43,
+    "xp": 292900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 9,
+    "id": 44,
+    "xp": 294900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 9,
+    "id": 45,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 9,
+    "id": 46,
+    "xp": 295900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 9,
+    "id": 47,
+    "xp": 297900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 10,
+    "id": 1,
+    "xp": 328300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 10,
+    "id": 2,
+    "xp": 328300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 3,
+    "xp": 328100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 4,
+    "xp": 328700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 5,
+    "xp": 324900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 8,
+    "xp": 328300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 10,
+    "id": 9,
+    "xp": 325700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 10,
+    "id": 11,
+    "xp": 327700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 12,
+    "xp": 329500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 10,
+    "id": 13,
+    "xp": 327900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 10,
+    "id": 15,
+    "xp": 329700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 10,
+    "id": 16,
+    "xp": 325300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 17,
+    "xp": 329100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 19,
+    "xp": 328900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 10,
+    "id": 20,
+    "xp": 326700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 22,
+    "xp": 326300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 10,
+    "id": 23,
+    "xp": 327300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 24,
+    "xp": 328300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 25,
+    "xp": 327700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 10,
+    "id": 27,
+    "xp": 327300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 10,
+    "id": 28,
+    "xp": 329100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 29,
+    "xp": 327300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 31,
+    "xp": 325700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 10,
+    "id": 32,
+    "xp": 329100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 34,
+    "xp": 325500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 35,
+    "xp": 327300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 10,
+    "id": 36,
+    "xp": 327300,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 39,
+    "xp": 327300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 10,
+    "id": 41,
+    "xp": 330700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 10,
+    "id": 44,
+    "xp": 329100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 45,
+    "xp": 326300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 10,
+    "id": 46,
+    "xp": 325300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 10,
+    "id": 47,
+    "xp": 326300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 10,
+    "id": 48,
+    "xp": 327300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 10,
+    "id": 49,
+    "xp": 322300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 10,
+    "id": 50,
+    "xp": 329300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 11,
+    "id": 1,
+    "xp": 361700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 2,
+    "xp": 355600,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 11,
+    "id": 4,
+    "xp": 359500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 5,
+    "xp": 358500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 11,
+    "id": 6,
+    "xp": 358100,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 7,
+    "xp": 358100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 11,
+    "id": 8,
+    "xp": 359500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 11,
+    "id": 9,
+    "xp": 360100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 11,
+    "xp": 362500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 11,
+    "id": 12,
+    "xp": 360500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 11,
+    "id": 15,
+    "xp": 360500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 11,
+    "id": 16,
+    "xp": 358100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 11,
+    "id": 17,
+    "xp": 361900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 19,
+    "xp": 359900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 20,
+    "xp": 358500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 11,
+    "id": 21,
+    "xp": 358100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 11,
+    "id": 22,
+    "xp": 358100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 23,
+    "xp": 360100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 11,
+    "id": 24,
+    "xp": 361700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 11,
+    "id": 27,
+    "xp": 358300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 11,
+    "id": 28,
+    "xp": 361900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 29,
+    "xp": 359100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 30,
+    "xp": 359200,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 11,
+    "id": 31,
+    "xp": 361900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 11,
+    "id": 32,
+    "xp": 356300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 11,
+    "id": 33,
+    "xp": 360100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 11,
+    "id": 34,
+    "xp": 361100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 35,
+    "xp": 361500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 11,
+    "id": 37,
+    "xp": 361900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 38,
+    "xp": 360100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 11,
+    "id": 39,
+    "xp": 361100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 11,
+    "id": 40,
+    "xp": 360100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 11,
+    "id": 42,
+    "xp": 361500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 11,
+    "id": 43,
+    "xp": 358100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 11,
+    "id": 44,
+    "xp": 361900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 12,
+    "id": 1,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 12,
+    "id": 2,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 12,
+    "id": 4,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 6,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 12,
+    "id": 8,
+    "xp": 389900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 12,
+    "id": 10,
+    "xp": 390900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 12,
+    "id": 11,
+    "xp": 392900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 13,
+    "xp": 387900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 12,
+    "id": 15,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 12,
+    "id": 16,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 12,
+    "id": 19,
+    "xp": 389900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 12,
+    "id": 20,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 12,
+    "id": 21,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 22,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 12,
+    "id": 25,
+    "xp": 393900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 12,
+    "id": 27,
+    "xp": 394300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 12,
+    "id": 28,
+    "xp": 393700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 29,
+    "xp": 389900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 31,
+    "xp": 391500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 12,
+    "id": 32,
+    "xp": 393700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 12,
+    "id": 34,
+    "xp": 394300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 12,
+    "id": 35,
+    "xp": 389900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 12,
+    "id": 36,
+    "xp": 390900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 38,
+    "xp": 392900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 12,
+    "id": 39,
+    "xp": 393700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 42,
+    "xp": 393700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 43,
+    "xp": 389900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 12,
+    "id": 44,
+    "xp": 391900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 12,
+    "id": 45,
+    "xp": 390900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 12,
+    "id": 47,
+    "xp": 389900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 12,
+    "id": 48,
+    "xp": 390900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 12,
+    "id": 49,
+    "xp": 392900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  },
+  {
+    "board": 13,
+    "id": 1,
+    "xp": 425300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 2,
+    "xp": 423700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 13,
+    "id": 4,
+    "xp": 424100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 5,
+    "xp": 424100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 13,
+    "id": 6,
+    "xp": 421700,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 7,
+    "xp": 423700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 13,
+    "id": 8,
+    "xp": 423100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 13,
+    "id": 9,
+    "xp": 421700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 11,
+    "xp": 426100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece"
+  },
+  {
+    "board": 13,
+    "id": 12,
+    "xp": 423100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 13,
+    "id": 15,
+    "xp": 422100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 13,
+    "id": 16,
+    "xp": 422700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 13,
+    "id": 17,
+    "xp": 425500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 19,
+    "xp": 423500,
+    "sku": "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 20,
+    "xp": 423000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 13,
+    "id": 21,
+    "xp": 419000,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 13,
+    "id": 22,
+    "xp": 423700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 24,
+    "xp": 424300,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 13,
+    "id": 26,
+    "xp": 420960,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 13,
+    "id": 27,
+    "xp": 425500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 28,
+    "xp": 423700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 29,
+    "xp": 423800,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 13,
+    "id": 30,
+    "xp": 425500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 13,
+    "id": 31,
+    "xp": 423900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 13,
+    "id": 32,
+    "xp": 426700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode"
+  },
+  {
+    "board": 13,
+    "id": 33,
+    "xp": 423700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 34,
+    "xp": 422700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice"
+  },
+  {
+    "board": 13,
+    "id": 35,
+    "xp": 426100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode"
+  },
+  {
+    "board": 13,
+    "id": 37,
+    "xp": 425500,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 38,
+    "xp": 423900,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode"
+  },
+  {
+    "board": 13,
+    "id": 39,
+    "xp": 422700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode"
+  },
+  {
+    "board": 13,
+    "id": 40,
+    "xp": 422700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode"
+  },
+  {
+    "board": 13,
+    "id": 42,
+    "xp": 423100,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken"
+  },
+  {
+    "board": 13,
+    "id": 43,
+    "xp": 423700,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode"
+  },
+  {
+    "board": 13,
+    "id": 44,
+    "xp": 426400,
+    "sku": "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice"
+  }
+]

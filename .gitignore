@@ -1,0 +1,5 @@
+node_modules/
+database/
+logs/
+config.json
+static/videos/

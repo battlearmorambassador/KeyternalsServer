@@ -1,0 +1,13 @@
+{
+  "database": {
+    "engine": "MongoDB 7.0",
+    "dbPath": "./database"
+  },
+  "bindAddress": "0.0.0.0",
+  "httpPort": 8780,
+  "myAddress": "127.0.0.1",
+  "autoCreateAccount": true,
+  "logRequestBodies": false,
+  "startingGameCredits": 0,
+  "infiniteGameCredits": false
+}

@@ -1,0 +1,706 @@
+[
+  {
+    "Name": "KSCherry100x1XpBooster",
+    "TypeId": "/Keystone/Skus/Boosters/KSCherry100x1XpBooster",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Boosters/KSCherry100x1XpBooster",
+    "GameCredits": 40,
+    "DiscountGameCredits": 40
+  },
+  {
+    "Name": "KSCola100x10XpBooster",
+    "TypeId": "/Keystone/Skus/Boosters/KSCola100x10XpBooster",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Boosters/KSCola100x10XpBooster",
+    "GameCredits": 310,
+    "DiscountGameCredits": 310
+  },
+  {
+    "Name": "NatchOs100x10XpBooster",
+    "TypeId": "/Keystone/Skus/Boosters/NatchOs100x10XpBooster",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Boosters/NatchOs100x10XpBooster",
+    "GameCredits": 310,
+    "DiscountGameCredits": 310
+  },
+  {
+    "Name": "BristleCardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/BristleCardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/BristleCardPack",
+    "GameCredits": 360,
+    "DiscountGameCredits": 360
+  },
+  {
+    "Name": "CardPackPlaytest",
+    "TypeId": "/Keystone/Skus/CardPacks/CardPackPlaytest",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/CardPackPlaytest",
+    "GameCredits": 10,
+    "DiscountGameCredits": 10
+  },
+  {
+    "Name": "Market15CardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/Market15CardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/Market15CardPack",
+    "GameCredits": 3375,
+    "DiscountGameCredits": 3375
+  },
+  {
+    "Name": "Market1CardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/Market1CardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/Market1CardPack",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "Market2CardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/Market2CardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/Market2CardPack",
+    "GameCredits": 600,
+    "DiscountGameCredits": 600
+  },
+  {
+    "Name": "Market40CardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/Market40CardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/Market40CardPack",
+    "GameCredits": 7200,
+    "DiscountGameCredits": 7200
+  },
+  {
+    "Name": "Market60CardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/Market60CardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/Market60CardPack",
+    "GameCredits": 9000,
+    "DiscountGameCredits": 9000
+  },
+  {
+    "Name": "Market7CardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/Market7CardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/Market7CardPack",
+    "GameCredits": 1890,
+    "DiscountGameCredits": 1890
+  },
+  {
+    "Name": "NauticaCardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/NauticaCardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/NauticaCardPack",
+    "GameCredits": 420,
+    "DiscountGameCredits": 420
+  },
+  {
+    "Name": "NauticaLCardPack",
+    "TypeId": "/Keystone/Skus/CardPacks/NauticaLCardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/NauticaLCardPack",
+    "GameCredits": 420,
+    "DiscountGameCredits": 420
+  },
+  {
+    "Name": "RevenantTestPack",
+    "TypeId": "/Keystone/Skus/CardPacks/RevenantTestPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/CardPacks/RevenantTestPack",
+    "GameCredits": 100,
+    "DiscountGameCredits": 100
+  },
+  {
+    "Name": "MarketChampionBristleSapWall",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionBristleSapWall",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionBristleSapWall",
+    "GameCredits": 1240,
+    "DiscountGameCredits": 1240
+  },
+  {
+    "Name": "MarketChampionBristleTest",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionBristleTest",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionBristleTest",
+    "GameCredits": 10,
+    "DiscountGameCredits": 10
+  },
+  {
+    "Name": "MarketChampionBristleVineCage",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionBristleVineCage",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionBristleVineCage",
+    "GameCredits": 960,
+    "DiscountGameCredits": 960
+  },
+  {
+    "Name": "MarketChampionHealerTest",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionHealerTest",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionHealerTest",
+    "GameCredits": 10,
+    "DiscountGameCredits": 10
+  },
+  {
+    "Name": "MarketChampionNauticaOctopus",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionNauticaOctopus",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionNauticaOctopus",
+    "GameCredits": 960,
+    "DiscountGameCredits": 960
+  },
+  {
+    "Name": "MarketChampionNauticaSwordfish",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionNauticaSwordfish",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionNauticaSwordfish",
+    "GameCredits": 1730,
+    "DiscountGameCredits": 1730
+  },
+  {
+    "Name": "MarketChampionNiiaSpiritTrap",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionNiiaSpiritTrap",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionNiiaSpiritTrap",
+    "GameCredits": 2020,
+    "DiscountGameCredits": 2020
+  },
+  {
+    "Name": "MarketChampionNiiaVisionWard",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionNiiaVisionWard",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionNiiaVisionWard",
+    "GameCredits": 2300,
+    "DiscountGameCredits": 2300
+  },
+  {
+    "Name": "MarketChampionRayHealStation",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionRayHealStation",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionRayHealStation",
+    "GameCredits": 1240,
+    "DiscountGameCredits": 1240
+  },
+  {
+    "Name": "MarketChampionRayPhaseWalk",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionRayPhaseWalk",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionRayPhaseWalk",
+    "GameCredits": 1730,
+    "DiscountGameCredits": 1730
+  },
+  {
+    "Name": "MarketChampionRevenantHavocBag",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionRevenantHavocBag",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionRevenantHavocBag",
+    "GameCredits": 1700,
+    "DiscountGameCredits": 1700
+  },
+  {
+    "Name": "MarketChampionRevenantMeatBag",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionRevenantMeatBag",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionRevenantMeatBag",
+    "GameCredits": 1700,
+    "DiscountGameCredits": 1700
+  },
+  {
+    "Name": "MarketChampionRevenantSmogBag",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionRevenantSmogBag",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionRevenantSmogBag",
+    "GameCredits": 1700,
+    "DiscountGameCredits": 1700
+  },
+  {
+    "Name": "MarketChampionWinterRaidBeacon",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionWinterRaidBeacon",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionWinterRaidBeacon",
+    "GameCredits": 2160,
+    "DiscountGameCredits": 2160
+  },
+  {
+    "Name": "MarketChampionWinterWhiteNoise",
+    "TypeId": "/Keystone/Skus/Champions/MarketChampionWinterWhiteNoise",
+    "ConcreteType": "/Keystone/Skus/KeystoneChampionPack",
+    "Resource": "/Keystone/Skus/Champions/MarketChampionWinterWhiteNoise",
+    "GameCredits": 2592,
+    "DiscountGameCredits": 2592
+  },
+  {
+    "Name": "FragmentCharm",
+    "TypeId": "/Keystone/Skus/Cosmetics/Generic/FragmentCharm",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Generic/FragmentCharm",
+    "GameCredits": 690,
+    "DiscountGameCredits": 690
+  },
+  {
+    "Name": "KeystoneApexCharm",
+    "TypeId": "/Keystone/Skus/Cosmetics/Generic/KeystoneApexCharm",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Generic/KeystoneApexCharm",
+    "GameCredits": 790,
+    "DiscountGameCredits": 790
+  },
+  {
+    "Name": "TridentDevil",
+    "TypeId": "/Keystone/Skus/Cosmetics/Nautica/TridentDevil",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Nautica/TridentDevil",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "TridentRiptide",
+    "TypeId": "/Keystone/Skus/Cosmetics/Nautica/TridentRiptide",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Nautica/TridentRiptide",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "DemonBowArcticFeather",
+    "TypeId": "/Keystone/Skus/Cosmetics/Niia/DemonBowArcticFeather",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Niia/DemonBowArcticFeather",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "DemonBowWoodland",
+    "TypeId": "/Keystone/Skus/Cosmetics/Niia/DemonBowWoodland",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Niia/DemonBowWoodland",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "RayGunMint",
+    "TypeId": "/Keystone/Skus/Cosmetics/Ray/RayGunMint",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Ray/RayGunMint",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "RayGunSoda",
+    "TypeId": "/Keystone/Skus/Cosmetics/Ray/RayGunSoda",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Ray/RayGunSoda",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "RayUFOCharm",
+    "TypeId": "/Keystone/Skus/Cosmetics/Ray/RayUFOCharm",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Ray/RayUFOCharm",
+    "GameCredits": 410,
+    "DiscountGameCredits": 410
+  },
+  {
+    "Name": "DreadBulbCharm",
+    "TypeId": "/Keystone/Skus/Cosmetics/Revenant/DreadBulbCharm",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Revenant/DreadBulbCharm",
+    "GameCredits": 380,
+    "DiscountGameCredits": 380
+  },
+  {
+    "Name": "SplitterCarnival",
+    "TypeId": "/Keystone/Skus/Cosmetics/Revenant/SplitterCarnival",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Revenant/SplitterCarnival",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "SplitterGolden",
+    "TypeId": "/Keystone/Skus/Cosmetics/Revenant/SplitterGolden",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Revenant/SplitterGolden",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "OathkeeperJungle",
+    "TypeId": "/Keystone/Skus/Cosmetics/Winter/OathkeeperJungle",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Winter/OathkeeperJungle",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "OathkeeperTiger",
+    "TypeId": "/Keystone/Skus/Cosmetics/Winter/OathkeeperTiger",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Winter/OathkeeperTiger",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "TyphonAltStormTrooper",
+    "TypeId": "/Keystone/Skus/Cosmetics/Winter/TyphonAltStormTrooper",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Winter/TyphonAltStormTrooper",
+    "GameCredits": 290,
+    "DiscountGameCredits": 290
+  },
+  {
+    "Name": "WinterChestCharm",
+    "TypeId": "/Keystone/Skus/Cosmetics/Winter/WinterChestCharm",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Cosmetics/Winter/WinterChestCharm",
+    "GameCredits": 310,
+    "DiscountGameCredits": 310
+  },
+  {
+    "Name": "DeckNiiaBasic",
+    "TypeId": "/Keystone/Skus/Decks/DeckNiiaBasic",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Decks/DeckNiiaBasic",
+    "GameCredits": 850,
+    "DiscountGameCredits": 850
+  },
+  {
+    "Name": "DeckRayBasic",
+    "TypeId": "/Keystone/Skus/Decks/DeckRayBasic",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Decks/DeckRayBasic",
+    "GameCredits": 850,
+    "DiscountGameCredits": 850
+  },
+  {
+    "Name": "DeckWinterBasic",
+    "TypeId": "/Keystone/Skus/Decks/DeckWinterBasic",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Decks/DeckWinterBasic",
+    "GameCredits": 850,
+    "DiscountGameCredits": 850
+  },
+  {
+    "Name": "BristleGamePieceA",
+    "TypeId": "/Keystone/Skus/GamePieces/BristleGamePieceA",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/BristleGamePieceA",
+    "GameCredits": 300,
+    "DiscountGameCredits": 300
+  },
+  {
+    "Name": "BristleGamePieceB",
+    "TypeId": "/Keystone/Skus/GamePieces/BristleGamePieceB",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/BristleGamePieceB",
+    "GameCredits": 500,
+    "DiscountGameCredits": 500
+  },
+  {
+    "Name": "BristleGamePieceC",
+    "TypeId": "/Keystone/Skus/GamePieces/BristleGamePieceC",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/BristleGamePieceC",
+    "GameCredits": 600,
+    "DiscountGameCredits": 600
+  },
+  {
+    "Name": "BristleGamePieceD",
+    "TypeId": "/Keystone/Skus/GamePieces/BristleGamePieceD",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/BristleGamePieceD",
+    "GameCredits": 700,
+    "DiscountGameCredits": 700
+  },
+  {
+    "Name": "BristleGamePieceE",
+    "TypeId": "/Keystone/Skus/GamePieces/BristleGamePieceE",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/BristleGamePieceE",
+    "GameCredits": 800,
+    "DiscountGameCredits": 800
+  },
+  {
+    "Name": "BristleGamePieceF",
+    "TypeId": "/Keystone/Skus/GamePieces/BristleGamePieceF",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/BristleGamePieceF",
+    "GameCredits": 900,
+    "DiscountGameCredits": 900
+  },
+  {
+    "Name": "NauticaGamePieceA",
+    "TypeId": "/Keystone/Skus/GamePieces/NauticaGamePieceA",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NauticaGamePieceA",
+    "GameCredits": 300,
+    "DiscountGameCredits": 300
+  },
+  {
+    "Name": "NauticaGamePieceB",
+    "TypeId": "/Keystone/Skus/GamePieces/NauticaGamePieceB",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NauticaGamePieceB",
+    "GameCredits": 500,
+    "DiscountGameCredits": 500
+  },
+  {
+    "Name": "NauticaGamePieceC",
+    "TypeId": "/Keystone/Skus/GamePieces/NauticaGamePieceC",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NauticaGamePieceC",
+    "GameCredits": 600,
+    "DiscountGameCredits": 600
+  },
+  {
+    "Name": "NauticaGamePieceD",
+    "TypeId": "/Keystone/Skus/GamePieces/NauticaGamePieceD",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NauticaGamePieceD",
+    "GameCredits": 700,
+    "DiscountGameCredits": 700
+  },
+  {
+    "Name": "NauticaGamePieceE",
+    "TypeId": "/Keystone/Skus/GamePieces/NauticaGamePieceE",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NauticaGamePieceE",
+    "GameCredits": 800,
+    "DiscountGameCredits": 800
+  },
+  {
+    "Name": "NauticaGamePieceF",
+    "TypeId": "/Keystone/Skus/GamePieces/NauticaGamePieceF",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NauticaGamePieceF",
+    "GameCredits": 900,
+    "DiscountGameCredits": 900
+  },
+  {
+    "Name": "NiiaGamePieceA",
+    "TypeId": "/Keystone/Skus/GamePieces/NiiaGamePieceA",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NiiaGamePieceA",
+    "GameCredits": 300,
+    "DiscountGameCredits": 300
+  },
+  {
+    "Name": "NiiaGamePieceB",
+    "TypeId": "/Keystone/Skus/GamePieces/NiiaGamePieceB",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NiiaGamePieceB",
+    "GameCredits": 500,
+    "DiscountGameCredits": 500
+  },
+  {
+    "Name": "NiiaGamePieceC",
+    "TypeId": "/Keystone/Skus/GamePieces/NiiaGamePieceC",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NiiaGamePieceC",
+    "GameCredits": 600,
+    "DiscountGameCredits": 600
+  },
+  {
+    "Name": "NiiaGamePieceD",
+    "TypeId": "/Keystone/Skus/GamePieces/NiiaGamePieceD",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NiiaGamePieceD",
+    "GameCredits": 700,
+    "DiscountGameCredits": 700
+  },
+  {
+    "Name": "NiiaGamePieceE",
+    "TypeId": "/Keystone/Skus/GamePieces/NiiaGamePieceE",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NiiaGamePieceE",
+    "GameCredits": 800,
+    "DiscountGameCredits": 800
+  },
+  {
+    "Name": "NiiaGamePieceF",
+    "TypeId": "/Keystone/Skus/GamePieces/NiiaGamePieceF",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/NiiaGamePieceF",
+    "GameCredits": 900,
+    "DiscountGameCredits": 900
+  },
+  {
+    "Name": "RayGamePieceA",
+    "TypeId": "/Keystone/Skus/GamePieces/RayGamePieceA",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RayGamePieceA",
+    "GameCredits": 300,
+    "DiscountGameCredits": 300
+  },
+  {
+    "Name": "RayGamePieceB",
+    "TypeId": "/Keystone/Skus/GamePieces/RayGamePieceB",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RayGamePieceB",
+    "GameCredits": 500,
+    "DiscountGameCredits": 500
+  },
+  {
+    "Name": "RayGamePieceC",
+    "TypeId": "/Keystone/Skus/GamePieces/RayGamePieceC",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RayGamePieceC",
+    "GameCredits": 600,
+    "DiscountGameCredits": 600
+  },
+  {
+    "Name": "RayGamePieceD",
+    "TypeId": "/Keystone/Skus/GamePieces/RayGamePieceD",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RayGamePieceD",
+    "GameCredits": 700,
+    "DiscountGameCredits": 700
+  },
+  {
+    "Name": "RayGamePieceE",
+    "TypeId": "/Keystone/Skus/GamePieces/RayGamePieceE",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RayGamePieceE",
+    "GameCredits": 800,
+    "DiscountGameCredits": 800
+  },
+  {
+    "Name": "RayGamePieceF",
+    "TypeId": "/Keystone/Skus/GamePieces/RayGamePieceF",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RayGamePieceF",
+    "GameCredits": 800,
+    "DiscountGameCredits": 800
+  },
+  {
+    "Name": "RevenantGamePieceA",
+    "TypeId": "/Keystone/Skus/GamePieces/RevenantGamePieceA",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RevenantGamePieceA",
+    "GameCredits": 300,
+    "DiscountGameCredits": 300
+  },
+  {
+    "Name": "RevenantGamePieceB",
+    "TypeId": "/Keystone/Skus/GamePieces/RevenantGamePieceB",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RevenantGamePieceB",
+    "GameCredits": 500,
+    "DiscountGameCredits": 500
+  },
+  {
+    "Name": "RevenantGamePieceC",
+    "TypeId": "/Keystone/Skus/GamePieces/RevenantGamePieceC",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RevenantGamePieceC",
+    "GameCredits": 600,
+    "DiscountGameCredits": 600
+  },
+  {
+    "Name": "RevenantGamePieceD",
+    "TypeId": "/Keystone/Skus/GamePieces/RevenantGamePieceD",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RevenantGamePieceD",
+    "GameCredits": 700,
+    "DiscountGameCredits": 700
+  },
+  {
+    "Name": "RevenantGamePieceE",
+    "TypeId": "/Keystone/Skus/GamePieces/RevenantGamePieceE",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RevenantGamePieceE",
+    "GameCredits": 800,
+    "DiscountGameCredits": 800
+  },
+  {
+    "Name": "RevenantGamePieceF",
+    "TypeId": "/Keystone/Skus/GamePieces/RevenantGamePieceF",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/RevenantGamePieceF",
+    "GameCredits": 900,
+    "DiscountGameCredits": 900
+  },
+  {
+    "Name": "WinterGamePieceA",
+    "TypeId": "/Keystone/Skus/GamePieces/WinterGamePieceA",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/WinterGamePieceA",
+    "GameCredits": 300,
+    "DiscountGameCredits": 300
+  },
+  {
+    "Name": "WinterGamePieceB",
+    "TypeId": "/Keystone/Skus/GamePieces/WinterGamePieceB",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/WinterGamePieceB",
+    "GameCredits": 500,
+    "DiscountGameCredits": 500
+  },
+  {
+    "Name": "WinterGamePieceC",
+    "TypeId": "/Keystone/Skus/GamePieces/WinterGamePieceC",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/WinterGamePieceC",
+    "GameCredits": 600,
+    "DiscountGameCredits": 600
+  },
+  {
+    "Name": "WinterGamePieceD",
+    "TypeId": "/Keystone/Skus/GamePieces/WinterGamePieceD",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/WinterGamePieceD",
+    "GameCredits": 700,
+    "DiscountGameCredits": 700
+  },
+  {
+    "Name": "WinterGamePieceE",
+    "TypeId": "/Keystone/Skus/GamePieces/WinterGamePieceE",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/WinterGamePieceE",
+    "GameCredits": 800,
+    "DiscountGameCredits": 800
+  },
+  {
+    "Name": "WinterGamePieceF",
+    "TypeId": "/Keystone/Skus/GamePieces/WinterGamePieceF",
+    "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",
+    "Resource": "/Keystone/Skus/GamePieces/WinterGamePieceF",
+    "GameCredits": 900,
+    "DiscountGameCredits": 900
+  },
+  {
+    "Name": "MarketSkuAdvanceNodeToken",
+    "TypeId": "/Keystone/Skus/Progression/MarketSkuAdvanceNodeToken",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/Progression/MarketSkuAdvanceNodeToken",
+    "GameCredits": 400,
+    "DiscountGameCredits": 400
+  },
+  {
+    "Name": "ProgressionNiiaCardPack",
+    "TypeId": "/Keystone/Skus/ProgressionRewards/ProgressionNiiaCardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/ProgressionRewards/ProgressionNiiaCardPack",
+    "GameCredits": 320,
+    "DiscountGameCredits": 320
+  },
+  {
+    "Name": "ProgressionRayCardPack",
+    "TypeId": "/Keystone/Skus/ProgressionRewards/ProgressionRayCardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/ProgressionRewards/ProgressionRayCardPack",
+    "GameCredits": 280,
+    "DiscountGameCredits": 280
+  },
+  {
+    "Name": "ProgressionWinterCardPack",
+    "TypeId": "/Keystone/Skus/ProgressionRewards/ProgressionWinterCardPack",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/ProgressionRewards/ProgressionWinterCardPack",
+    "GameCredits": 280,
+    "DiscountGameCredits": 280
+  }
+]

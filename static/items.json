@@ -1,0 +1,1328 @@
+[
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleBarkwall",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Barkwall"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleBuffDeadwood",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Buff Deadwood"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleBuffDebrisBoost",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Buff Debris Boost"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleBuffLastingWalls",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Buff Lasting Walls"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePickUpLogClub",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Pick Up Log Club"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePickUpPlantHands",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Pick Up Plant Hands"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePickUpWoodHammer",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Pick Up Wood Hammer"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePickupRock",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Pickup Rock"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePickupSpearSeed",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Pickup Spear Seed"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePickupSwarmBomb",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Pickup Swarm Bomb"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePlacementSeedling",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Placement Seedling"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpDecay",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Decay"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/PowerUpHardened",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Hardened"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpImprovedWalls",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Improved Walls"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpMadMortar",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Mad Mortar"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpRegenRoot",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Regen Root"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpRevengeOfTheForest",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Revenge Of The Forest"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpThorny",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Thorny"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpThornyWalls",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Thorny Walls"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpTremorSteps",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Tremor Steps"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpWrecklessWalls",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Power Up Wreckless Walls"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleSapShield",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Sap Shield"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleSiegeBoulder",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Siege Boulder"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleSiegeSeed",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Siege Seed"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleTrample",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Trample"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Card/BristleVineCage",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Bristle Vine Cage"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/BuffExtendedClip",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Buff Extended Clip"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/BuffPump",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Buff Pump"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/BuffRapidReload",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Buff Rapid Reload"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/BuffRecall",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Buff Recall"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/BuffReturn",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Buff Return"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/BuffTrailBlazer",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Buff Trail Blazer"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/BuffVeiledReturn",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Buff Veiled Return"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/EmptyPlaceholder",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Empty Placeholder"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/PowerUpAdditionalPlaceable",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Power Up Additional Placeable"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/PowerUpReinforce",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Power Up Reinforce"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/PowerUpSteadyHand",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Power Up Steady Hand"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/PowerUpUltiplier",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Power Up Ultiplier"
+  },
+  {
+    "resource": "/Keystone/CardSet/Generic/Card/VeilSleeveCard",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Generic Veil Sleeve Card"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericAssault/Card/BuffBallisticFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericAssault Buff Ballistic Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericAssault/Card/BuffEnergyFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericAssault Buff Energy Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericAssault/Card/BuffExplosiveFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericAssault Buff Explosive Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericAssault/Card/BuffMeleeFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericAssault Buff Melee Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericControl/Card/BuffChampionAbilityFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericControl Buff Champion Ability Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericControl/Card/BuffChampionPowerFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericControl Buff Champion Power Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericControl/Card/PowerUpCardFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericControl Power Up Card Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericControl/Card/UpgradeCardFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericControl Upgrade Card Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericTank/Card/BuffAbilityFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericTank Buff Ability Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericTank/Card/BuffDamageFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericTank Buff Damage Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericTank/Card/BuffHealthFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericTank Buff Health Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/GenericTank/Card/BuffSpeedFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "GenericTank Buff Speed Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/Imara/Card/HoBSerratedBlades",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Imara Ho BSerrated Blades"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaBuffAbsorb",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Buff Absorb"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaBuffPredatorOfTheSea",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Buff Predator Of The Sea"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaCycloneStaff",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Cyclone Staff"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaOctopus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Octopus"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpBident",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Pick Up Bident"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpTrident",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Pick Up Trident"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpUrchinGauntlet",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Pick Up Urchin Gauntlet"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpWaterRing",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Pick Up Water Ring"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpConchOfFallenHeroes",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Conch Of Fallen Heroes"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpDeadlyCurrents",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Deadly Currents"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpDropInTheOcean",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Drop In The Ocean"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpLeviathan",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Leviathan"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpManifestsFury",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Manifests Fury"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpManifestsGift",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Manifests Gift"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpOceansBoon",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Oceans Boon"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpPoisonedWaters",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Poisoned Waters"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpSchoolingPiranhas",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Schooling Piranhas"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpSeasBounty",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Seas Bounty"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpSpinesOfTheDeep",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Spines Of The Deep"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpWaterWorks",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Water Works"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpWhaleOfATime",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Power Up Whale Of ATime"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaSeaStar",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Sea Star"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaTidesReturn",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Tides Return"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Card/NauticaWaveBracer",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Nautica Wave Bracer"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/BuffSniperProtection",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Buff Sniper Protection"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Broadhead Arrows"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffCriticalFinesse",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Critical Finesse"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffCriticalSuccess",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Critical Success"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffDashStrike",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Dash Strike"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffDash1m",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Dash1m"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffDash30m",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Dash30m"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffHauntDuration",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Haunt Duration"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffQuickPull",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Quick Pull"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffSniperFocus",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Sniper Focus"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffSwiftDash",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Swift Dash"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffTrapRange",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Trap Range"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffTrapShot",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Trap Shot"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffVengefulResurgence",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Vengeful Resurgence"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Venomous Bite"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpBuffVexingHaunt",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Buff Vexing Haunt"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Pick Up Fire Trap"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpPickUpSpecter",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Pick Up Specter"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpPickUpSpecterAlt",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Pick Up Specter Alt"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpPickUpSpecterUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Pick Up Specter Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpPickUpWindSpiritTrap",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Pick Up Wind Spirit Trap"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonBoost",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Power Up Poison Boost"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonMelee",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Gp Power Up Poison Melee"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/NiiaPlacementGroundingTotem",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Placement Grounding Totem"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Card/PowerUpAdditionalTrap",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Niia Power Up Additional Trap"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/BallisticUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Ballistic Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/BuffEmergencyRepair",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Buff Emergency Repair"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/BuffMaintenanceMicroBots",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Buff Maintenance Micro Bots"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyBuffJetBoost",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Buff Jet Boost"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunAlt",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Pick Up Ray Gun Alt"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunBase",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Pick Up Ray Gun Base"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunFastOverheat",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Pick Up Ray Gun Fast Overheat"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunSlowFire",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Pick Up Ray Gun Slow Fire"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Pick Up Ray Gun Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyPlacementAmmoStation",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Placement Ammo Station"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyPlacementHealTurret",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Placement Heal Turret"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/ColonyTurret",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Colony Turret"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/HealChain",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Heal Chain"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/RayHealStation",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Heal Station"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/OverheatCooldown",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Overheat Cooldown"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/PlasmaTorch",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Plasma Torch"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/RayProtoTurret",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Proto Turret"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/RepairEfficiency",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray Repair Efficiency"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Card/UFOTurret",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Ray UFOTurret"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffBattleScarred",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff Battle Scarred"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffBetterBag",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff Better Bag"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffDoubleBag",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff Double Bag"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffHighPowerDentistRounds",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff High Power Dentist Rounds"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffLightningStrike",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff Lightning Strike"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffMeleeBoost",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff Melee Boost"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffSerratedAmmo",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff Serrated Ammo"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffShotgunRange",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Buff Shotgun Range"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpDefiler",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Pick Up Defiler"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerAlt",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Pick Up Defiler Alt"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Pick Up Defiler Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpHighNoon",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Pick Up High Noon"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningGun",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Pick Up Lightning Gun"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningHand",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Pick Up Lightning Hand"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpRiptide",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Pick Up Riptide"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpChargedHatchet",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Power Up Charged Hatchet"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpInstantBag",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Power Up Instant Bag"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpMeleeProtection",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Power Up Melee Protection"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpShockSkin",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Power Up Shock Skin"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpSiphonBoost",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Power Up Siphon Boost"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Ultimate/DesoUltimateWrackAndRuin",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Revenant Deso Ultimate Wrack And Ruin"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/BuffBottomlessClip",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Buff Bottomless Clip"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryBuffCoolingWinds",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Buff Cooling Winds"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryBuffCryoShots",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Buff Cryo Shots"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryBuffDeathShots",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Buff Death Shots"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryBuffIceStrike",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Buff Ice Strike"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryBuffSlider",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Buff Slider"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryHealthSerumCommon",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Health Serum Common"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpCryoGun",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Cryo Gun"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpHeater",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Heater"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpMariditeMortar",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Maridite Mortar"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpSiegeRail",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Siege Rail"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphon",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Typhon"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonAlt",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Typhon Alt"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonBurstFire",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Typhon Burst Fire"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonMarksman",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Typhon Marksman"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Pick Up Typhon Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpBombRun",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Power Up Bomb Run"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpFrostBite",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Power Up Frost Bite"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpIcedAmmo",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Power Up Iced Ammo"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpPenOathkeeper",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Power Up Pen Oathkeeper"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpPrecisionStrike",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Power Up Precision Strike"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Ultimate/CaryUltimateWrathOfGod",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Cary Ultimate Wrath Of God"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Card/FastActingCaryHealthSerum",
+    "concreteType": "/Keystone/Game/KeystoneCard",
+    "category": "Cards",
+    "name": "Winter Fast Acting Cary Health Serum"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Bristle Bark Wall"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Character/BristleSapShield",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Bristle Sap Shield"
+  },
+  {
+    "resource": "/Keystone/CardSet/Bristle/Character/BristleVineCage",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Bristle Vine Cage"
+  },
+  {
+    "resource": "/Keystone/CardSet/Goliath/Character/Goliath",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Goliath"
+  },
+  {
+    "resource": "/Keystone/CardSet/Imara/Character/Imara",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Imara"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Character/NauticaOctopus",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Nautica Octopus"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Nautica Sea Star"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Character/NauticaSwordfish",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Nautica Swordfish"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Niia Hunters Trap"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Character/NiiaSpiritTrap",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Niia Spirit Trap"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Character/NiiaVisionWard",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Niia Vision Ward"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Character/CombatRay",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Ray Combat Ray"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Character/RayHealStation",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Ray Heal Station"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Character/RayPhaseWalk",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Ray Phase Walk"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Ray Proto Turret"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Ray Pulse Turret"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Character/Revenant",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Revenant"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Revenant Havoc Bag"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Character/RevenantMeatBag",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Revenant Meat Bag"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Character/RevenantSmogBag",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Revenant Smog Bag"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Winter Health Serum"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Character/WinterRaidBeacon",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Winter Raid Beacon"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Character/WinterWhiteNoise",
+    "concreteType": "/Keystone/Game/KeystoneCharacter",
+    "category": "Characters",
+    "name": "Winter White Noise"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/AlphaTesterAvatar.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Alpha Tester Avatar"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar1.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar1"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar2.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar2"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar3.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar3"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar4.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar4"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar5.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar5"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar6.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar6"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar7.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar7"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar8.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar8"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/Avatar9.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Avatar9"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/BetaTesterAvatar.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Beta Tester Avatar"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/PrototypeRayAvatar.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Prototype Ray Avatar"
+  },
+  {
+    "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/SpectatorAvatar.png",
+    "concreteType": "/Keystone/Game/KeystonePortrait",
+    "category": "Portraits",
+    "name": "Spectator Avatar"
+  },
+  {
+    "resource": "/Keystone/Weapon/Cosmetics/FragmentCharmUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Fragment Charm Upgrade"
+  },
+  {
+    "resource": "/Keystone/Weapon/Cosmetics/GenericCharmUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Generic Charm Upgrade"
+  },
+  {
+    "resource": "/Keystone/Weapon/Cosmetics/KeystoneApexCharmUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Keystone Apex Charm Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentDevilUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Nautica Trident Devil Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Nautica/Weapon/Trident/Cosmetics/TridentRiptideUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Nautica Trident Riptide Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowArcticFeatherUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Niia Demon Bow Arctic Feather Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Niia/Weapon/DemonBow/Cosmetics/DemonBowWoodlandUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Niia Demon Bow Woodland Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunAlphaSkinUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Ray Gun Alpha Skin Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunPeppermintUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Ray Gun Peppermint Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Weapon/RayGun/Cosmetics/RayGunSodaUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Ray Gun Soda Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Ray Turret Prototype Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Charms/RayUFOCharmUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Ray UFOCharm Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Ray UFOPrototype Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Charms/DreadBulbCharmUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Revenant Dread Bulb Charm Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterCarnivalUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Revenant Splitter Carnival Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Revenant/Weapon/Dentist/Cosmetics/SplitterGoldenUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Revenant Splitter Golden Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Charms/WinterChestCharmUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Winter Chest Charm Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Charms/WinterEmblemCharmUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Winter Emblem Charm Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperJungleUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Winter Oathkeeper Jungle Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Weapon/OathKeeper/Cosmetics/OathkeeperTigerUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Winter Oathkeeper Tiger Upgrade"
+  },
+  {
+    "resource": "/Keystone/CardSet/Winter/Weapon/TyphonAlt/Cosmetics/TyphonAltStormtrooperUpgrade",
+    "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade",
+    "category": "Weapon skins",
+    "name": "Winter Typhon Alt Stormtrooper Upgrade"
+  }
+]

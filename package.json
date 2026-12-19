@@ -1,0 +1,24 @@
+{
+  "name": "keyternals-server",
+  "version": "0.1.0",
+  "description": "Keyternals: private server for The Amazing Eternals (2017 Steam closed beta build)",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "src/index.ts",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings=ExperimentalWarning src/index.ts"
+  },
+  "dependencies": {
+    "express": "^5",
+    "mongodb-memory-server-core": "^12.1.0",
+    "mongoose": "^9.13.6"
+  },
+  "optionalDependencies": {
+    "@types/express": "^5",
+    "@types/node": "^22"
+  }
+}

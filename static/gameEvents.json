@@ -1,0 +1,170 @@
+{
+    "/Keystone/GameEvents/Abolished": {
+        "tag": "Team Sweep",
+        "xp": 50
+    },
+    "/Keystone/GameEvents/Assassination": {
+        "tag": "ASSASSINATION_KILL",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/AssistOne": {
+        "tag": "ASSIST_ONE",
+        "xp": 2
+    },
+    "/Keystone/GameEvents/AssistSupport": {
+        "tag": "ASSIST_SUPPORT",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/AssistThree": {
+        "tag": "ASSIST_THREE",
+        "xp": 8
+    },
+    "/Keystone/GameEvents/AssistTwo": {
+        "tag": "ASSIST_TWO",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/Attacker": {
+        "tag": "ATTACKER",
+        "xp": 10
+    },
+    "/Keystone/GameEvents/CardCdAssist": {
+        "tag": "CD_ASSIST",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdAssistSupport": {
+        "tag": "CD_ASSIST_SUPPORT",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdDamage": {
+        "tag": "CD_DAMAGE",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdDeath": {
+        "tag": "CD_DEATH",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdDevicePlaced": {
+        "tag": "CD_DEVICE_PLACED",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdDoubleKill": {
+        "tag": "CD_DOUBLE_KILL",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdHeadshot": {
+        "tag": "CD_HEADSHOT",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdHealing": {
+        "tag": "CD_HEAL",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdInjury": {
+        "tag": "CD_INJURY",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdKill": {
+        "tag": "CD_KILL",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/CardCdMeleeKill": {
+        "tag": "CD_MELEE_KILL",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/Defender": {
+        "tag": "DEFENDER",
+        "xp": 10
+    },
+    "/Keystone/GameEvents/FragmentDestruction": {
+        "tag": "FRAGMENT_DESTRUCTION",
+        "xp": 10
+    },
+    "/Keystone/GameEvents/Headshot": {
+        "tag": "",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/Healing": {
+        "tag": "HEALING",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/KeystoneGameEventMgr": {
+        "tag": "",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/KeystoneMedal": {
+        "tag": "",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/Kill": {
+        "tag": "KILL",
+        "xp": 10
+    },
+    "/Keystone/GameEvents/KillFromTheGrave": {
+        "tag": "",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/KillStreakFour": {
+        "tag": "KILL_STREAK_FOUR",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/KillStreakMeleeFour": {
+        "tag": "KILL_STREAK_MELEE_FOUR",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/KillStreakMeleeThree": {
+        "tag": "KILL_STREAK_MELEE_THREE",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/MeleeKill": {
+        "tag": "MELEE_KILL",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/MultiKillFive": {
+        "tag": "MULTI_KILL_FIVE",
+        "xp": 20
+    },
+    "/Keystone/GameEvents/MultiKillFour": {
+        "tag": "MULTI_KILL_FOUR",
+        "xp": 15
+    },
+    "/Keystone/GameEvents/MultiKillThree": {
+        "tag": "MULTI_KILL_THREE",
+        "xp": 10
+    },
+    "/Keystone/GameEvents/MultiKillTwo": {
+        "tag": "MULTI_KILL_TWO",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/PlaceablesDestruction": {
+        "tag": "TURRET_DESTRUCTION",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/Revenge": {
+        "tag": "",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/RoundComplete": {
+        "tag": "ROUND_COMPLETE",
+        "xp": 800
+    },
+    "/Keystone/GameEvents/SiphonAssist": {
+        "tag": "SIPHON_ASSIST",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/Siphoner": {
+        "tag": "SIPHONER",
+        "xp": 10
+    },
+    "/Keystone/GameEvents/StreakStopped": {
+        "tag": "STREAK_STOPPED",
+        "xp": 5
+    },
+    "/Keystone/GameEvents/Suicide": {
+        "tag": "",
+        "xp": 0
+    },
+    "/Keystone/GameEvents/WonRound": {
+        "tag": "WON_ROUND",
+        "xp": 200
+    }
+}
