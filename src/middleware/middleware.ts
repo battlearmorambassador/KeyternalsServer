@@ -19,7 +19,8 @@ export const requestLogger = (req: Request, res: Response, next: NextFunction): 
         const status = `\x1b[${statusColor(res.statusCode)}m${res.statusCode}\x1b[39m`;
         logger.http(`${req.method} ${shortUrl(req)} ${status} ${ms} ms`);
     });
-    if (config.logRequestBodies && Buffer.isBuffer(req.body) && req.body.length) {
+    const isSnapshot = req.path.endsWith("/upload.php");
+    if (config.logRequestBodies && !isSnapshot && Buffer.isBuffer(req.body) && req.body.length) {
         const text = req.body.toString("utf8");
         try {
             logger.debug(`body of ${req.path}:`, JSON.parse(text));

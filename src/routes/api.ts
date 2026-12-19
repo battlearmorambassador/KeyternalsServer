@@ -29,6 +29,7 @@ import {
     acceptController,
     aggregateSessionsController,
     findSessionsController,
+    uploadController,
     getAccountIdController,
     getFriendsController,
     getVideoStreamController
@@ -74,6 +75,7 @@ route("findSessions", findSessionsController);
 route("keystoneFindSessions", findSessionsController);
 route("aggregateSessions", aggregateSessionsController);
 route("hostSession", hostSessionController);
+route("upload", uploadController);
 
 for (const name of [
     "addFriend",
@@ -87,8 +89,7 @@ for (const name of [
     "leaveSession",
     "updateSession",
     "deleteSession",
-    "verifyForceJoinSession",
-    "upload"
+    "verifyForceJoinSession"
 ]) {
     route(name, acceptController);
 }

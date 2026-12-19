@@ -9,6 +9,10 @@ export const acceptController: RequestHandler = (req, res) => {
     ok(res);
 };
 
+export const uploadController: RequestHandler = (_req, res) => {
+    ok(res);
+};
+
 export const getFriendsController: RequestHandler = async (req, res) => {
     await getAccountForRequest(req);
     res.json({ ActiveAvatarImageType: "", Current: [], IncomingFriendRequests: [], OutgoingFriendRequests: [] });
