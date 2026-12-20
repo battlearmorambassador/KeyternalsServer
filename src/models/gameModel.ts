@@ -10,6 +10,7 @@ export interface IDatabaseGame {
     map: string;
     gameMode: string;
     xp: number;
+    doubled: boolean;
     medals: string;
     boosterBonuses: string;
     log: string[];
@@ -26,6 +27,7 @@ const gameSchema = new Schema<IDatabaseGame>(
         map: { type: String, default: "" },
         gameMode: { type: String, default: "" },
         xp: { type: Number, default: 0 },
+        doubled: { type: Boolean, default: false },
         medals: { type: String, default: "[]" },
         boosterBonuses: { type: String, default: "[]" },
         log: { type: [String], default: [] },

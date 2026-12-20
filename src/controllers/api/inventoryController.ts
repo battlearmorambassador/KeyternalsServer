@@ -8,8 +8,10 @@ import {
     grantLoginReward,
     purchasables,
     purchaseWithCredits,
-    scrapXp
+    scrapXp,
+    skus
 } from "../../services/storeService.ts";
+import { Game } from "../../models/gameModel.ts";
 import { logger } from "../../utils/logger.ts";
 
 export const getItemsController: RequestHandler = async (req, res) => {
@@ -45,11 +47,31 @@ export const getPurchasableController: RequestHandler = (_req, res) => {
     ok(res, { output: purchasables });
 };
 
+// match XP without booster bonuses
+const baseXp = (game: { xp: number; boosterBonuses: string }): number => {
+    const bonuses = JSON.parse(game.boosterBonuses || "[]") as { count: number }[];
+    return Math.max(0, game.xp - bonuses.reduce((sum, b) => sum + (Number(b.count) || 0), 0));
+};
+
 export const gameCreditsPurchaseController: RequestHandler = async (req, res) => {
-    const inventory = await getInventory(await getAccountIdForRequest(req));
+    const account = await getAccountForRequest(req);
+    const inventory = await getInventory(account._id.toString());
     const typeId = String(getParams(req).typeId ?? "");
     try {
+        const multiple = skus[typeId]?.lastGameXpMultiple;
+        const lastGame = multiple
+            ? await Game.findOne({ accountId: account._id, finished: { $exists: true } }).sort({ finished: -1 })
+            : null;
+        if (multiple && (!lastGame || lastGame.doubled)) throw new Error("no match XP to double");
         const granted = purchaseWithCredits(inventory, typeId);
+        if (multiple && lastGame) {
+            const xp = baseXp(lastGame) * multiple;
+            lastGame.doubled = true;
+            await lastGame.save();
+            inventory.playerXP += xp;
+            advanceProgression(inventory);
+            logger.info(`${account.DisplayName} doubled game ${lastGame._id.toString()}: +${xp} XP`);
+        }
         await inventory.save();
         logger.info(`purchased ${typeId}: ${granted.items.length} item(s), ${granted.notifications} pack(s) to open`);
         ok(res, { gameCredits: displayCredits(inventory), items: granted.items.map(toItemJson) });

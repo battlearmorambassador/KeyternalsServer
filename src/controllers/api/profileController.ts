@@ -4,7 +4,7 @@ import { Account } from "../../models/loginModel.ts";
 import { getAccountForRequest } from "../../services/loginService.ts";
 import { getInventory, resetInventory } from "../../services/inventoryService.ts";
 import { asList, flatten, getParams, isObjectId, ok, toProfileJson } from "../../services/keystoneService.ts";
-import { activeBoostsJson, advanceProgression, consumeNotification } from "../../services/storeService.ts";
+import { activeBoostsJson, advanceProgression, consumeNotification, pieceLevel } from "../../services/storeService.ts";
 import { Game } from "../../models/gameModel.ts";
 import { toHistoryJson } from "./gameController.ts";
 import { logger } from "../../utils/logger.ts";
@@ -34,10 +34,9 @@ export const updateProfileController: RequestHandler = async (req, res) => {
     const p = getParams(req);
     if (p.portraitSelection !== undefined) inventory.portraitSelection = String(p.portraitSelection);
     if (p.boardPieceSelectionCharacter !== undefined || p.boardPieceSelectionLevel !== undefined) {
-        inventory.boardPieceSelection = {
-            character: String(p.boardPieceSelectionCharacter ?? inventory.boardPieceSelection.character),
-            level: Number(p.boardPieceSelectionLevel ?? inventory.boardPieceSelection.level)
-        };
+        const character = String(p.boardPieceSelectionCharacter ?? inventory.boardPieceSelection.character);
+        const level = Math.floor(Number(p.boardPieceSelectionLevel ?? inventory.boardPieceSelection.level)) || 0;
+        inventory.boardPieceSelection = { character, level: Math.max(0, Math.min(level, pieceLevel(inventory, character))) }; // only owned levels
     }
     if (Array.isArray(p.weaponUpgradeSelections)) inventory.weaponUpgradeSelection = p.weaponUpgradeSelections;
     await inventory.save();
@@ -64,11 +63,11 @@ export const getGameHistoryController: RequestHandler = async (req, res) => {
 export const getNotificationsController: RequestHandler = async (req, res) => {
     const account = await getAccountForRequest(req);
     const inventory = await getInventory(account._id.toString());
-    const reached = advanceProgression(inventory);
-    if (reached) {
-        await inventory.save();
-        logger.info(`${account.DisplayName} reached ${reached} board space(s)`);
-    } // applies board spaces earned since last check
+    const reached = advanceProgression(inventory); // applies board spaces earned since last check
+    const toasts = [...inventory.Toasts];
+    inventory.Toasts = [];
+    if (reached || toasts.length) await inventory.save();
+    if (reached) logger.info(`${account.DisplayName} reached ${reached} board space(s)`);
     ok(res, {
         output: inventory.Notifications.map(n => ({
             Resource: n.Resource,
@@ -77,7 +76,7 @@ export const getNotificationsController: RequestHandler = async (req, res) => {
             GuaranteedItemChoice: n.GuaranteedItemChoice,
             RandomItems: n.RandomItems.map(it => ({ resource: it.resource, quality: it.quality, variant: it.variant })) // drops the _id mongoose adds to subdocuments
         })),
-        toasts: [],
+        toasts,
         MinimumBuildId: 0,
         activeBoosts: activeBoostsJson(inventory)
     });
@@ -93,7 +92,14 @@ export const consumeNotificationController: RequestHandler = async (req, res) =>
     ok(res);
 };
 
-export const getNewsController: RequestHandler = (_req, res) => {
+export const getNewsController: RequestHandler = async (req, res) => {
     const time = new Date().toISOString();
-    ok(res, { output: news.map(item => flatten("newsItem", { ...item, time })) });
+    const name = await getAccountForRequest(req).then(
+        a => a.DisplayName,
+        () => "player"
+    );
+    const fill = (text: string): string => text.replaceAll("{username}", name);
+    ok(res, {
+        output: news.map(item => flatten("newsItem", { ...item, title: fill(item.title), content: fill(item.content), time }))
+    });
 };

@@ -2,6 +2,7 @@ import fs from "node:fs";
 import { Types } from "mongoose";
 import { Inventory, type IItemDatabase, type TInventoryDocument } from "../models/inventoryModel.ts";
 import { config } from "./configService.ts";
+import { removeBrokenCards, restorePieceLevels } from "./storeService.ts";
 
 interface IStarterItem {
     resource: string;
@@ -27,6 +28,8 @@ export const getInventory = async (accountOwnerId: string): Promise<TInventoryDo
         await createInventory(new Types.ObjectId(accountOwnerId));
         inventory = (await Inventory.findOne({ accountOwnerId }))!;
     }
+    restorePieceLevels(inventory);
+    removeBrokenCards(inventory);
     return inventory;
 };
 
@@ -42,6 +45,8 @@ export const resetInventory = async (inventory: TInventoryDocument): Promise<voi
         ProgressionNode: 0,
         ProgressionLog: [],
         ActiveBoosts: [],
+        BoardPieceLevels: [],
+        Toasts: [],
         LoginRewardDay: "",
         LoginRewardIndex: 0
     });

@@ -9,6 +9,13 @@ export const acceptController: RequestHandler = (req, res) => {
     ok(res);
 };
 
+export const reportPlayerController: RequestHandler = async (req, res) => {
+    const account = await getAccountForRequest(req);
+    const p = getParams(req);
+    logger.warn(`${account.DisplayName} reported ${String(p.offenderId)} in game ${String(p.gameId)}: ${String(p.reason)}`);
+    ok(res);
+};
+
 export const uploadController: RequestHandler = (_req, res) => {
     ok(res);
 };

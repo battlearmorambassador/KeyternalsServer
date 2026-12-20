@@ -29,6 +29,7 @@ import {
     acceptController,
     aggregateSessionsController,
     findSessionsController,
+    reportPlayerController,
     uploadController,
     getAccountIdController,
     getFriendsController,
@@ -76,14 +77,14 @@ route("keystoneFindSessions", findSessionsController);
 route("aggregateSessions", aggregateSessionsController);
 route("hostSession", hostSessionController);
 route("upload", uploadController);
+route("keystoneReportPlayer", reportPlayerController);
 
 for (const name of [
     "addFriend",
     "addFriends",
     "addPendingFriend",
     "removeFriend",
-    "keystoneReportPlayer",
-    "keystoneUpdateAssetInfo",
+    "keystoneUpdateAssetInfo", // developer tool that uploads package metadata
     "heartbeat",
     "joinSession",
     "leaveSession",

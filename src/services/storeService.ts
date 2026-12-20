@@ -11,6 +11,7 @@ interface ISkuItem {
 
 interface ISku {
     name: string;
+    marketName: string;
     unique: boolean;
     choice: number;
     choices: string[];
@@ -21,6 +22,8 @@ interface ISku {
     gameCredits: number;
     levelUps: number;
     substitute: string;
+    lastGameXpMultiple?: number;
+    pieceLevel?: { character: string; levels: number; requires: number };
     boost?: { name: string; cardSet: string; matches: number; percent: number; xpPerMatch: number };
 }
 
@@ -92,7 +95,9 @@ const gameConfig = readJson<{
     scrap: { XP: Record<string, number>; "XP MULTIPLIER": Record<string, number> };
     loginRewards: string[];
 }>("static/gameConfig.json");
-const LOGIN_REWARDS_FEATURE = "/Keystone/Skus/Features/LoginRewards";
+const FEATURES = "/Keystone/Skus/Features/";
+const FEATURE_TYPE = "/Keystone/Game/KeystoneSkuFeature";
+const LOGIN_REWARDS_FEATURE = `${FEATURES}LoginRewards`;
 
 const ONE_OF_A_KIND = new Set(["/Keystone/Game/KeystoneCharacter", "/Keystone/Game/KeystonePortrait"]);
 
@@ -189,7 +194,9 @@ export const grantSku = (
         return grantSku(inventory, sku.substitute, result, depth + 1);
     }
 
+    if (skuPath.startsWith(FEATURES) && !owns(inventory, skuPath)) addItem(inventory, result, { resource: skuPath, concreteType: FEATURE_TYPE }, 0);
     if (sku.boost) inventory.ActiveBoosts.push({ resource: skuPath, matches: sku.boost.matches });
+    if (sku.pieceLevel) raisePieceLevel(inventory, sku.pieceLevel);
 
     const before = result.items.length;
     for (const it of sku.items) addItem(inventory, result, it, 0);
@@ -289,9 +296,56 @@ export const advanceLevels = (inventory: TInventoryDocument, count: number): num
     return inventory.ProgressionNode;
 };
 
+// unlocked features (deck editor, daily booster); choices taken before features were stored only show in the log
+export const features = (inventory: TInventoryDocument): string[] => [
+    ...new Set([
+        ...inventory.Items.filter(it => it.concreteType == FEATURE_TYPE).map(it => it.resource),
+        ...inventory.ProgressionLog.flatMap(e => e.granted).filter(g => g.startsWith(FEATURES))
+    ])
+];
+
+const CARD_TYPE = "/Keystone/Game/KeystoneCard";
+const knownCards = new Set(catalogue.filter(c => c.concreteType == CARD_TYPE).map(c => c.resource));
+
+// cards the catalogue leaves out (no card set) crash the deck screen, so older accounts lose them
+export const removeBrokenCards = (inventory: TInventoryDocument): void => {
+    const broken = inventory.Items.filter(it => it.concreteType == CARD_TYPE && !knownCards.has(it.resource));
+    if (!broken.length) return;
+    const ids = new Set(broken.map(it => it._id.toString()));
+    inventory.Items = inventory.Items.filter(it => !ids.has(it._id.toString()));
+    for (const deck of inventory.Decks) deck.cards = deck.cards.filter(c => !ids.has(c.toString()));
+};
+
+// piece upgrades taken from the board before they were tracked
+export const restorePieceLevels = (inventory: TInventoryDocument): void => {
+    const visit = (path: string, depth: number): void => {
+        const sku = skus[path];
+        if (!sku || depth > 8) return;
+        if (sku.pieceLevel) raisePieceLevel(inventory, sku.pieceLevel);
+        for (const pack of sku.packs) visit(pack, depth + 1);
+    };
+    for (const entry of inventory.ProgressionLog) for (const g of entry.granted) visit(g, 0);
+};
+
+export const pieceLevel = (inventory: TInventoryDocument, character: string): number =>
+    inventory.BoardPieceLevels.find(p => p.character == character)?.level ?? 0;
+
+const raisePieceLevel = (inventory: TInventoryDocument, award: NonNullable<ISku["pieceLevel"]>): void => {
+    const level = award.requires + award.levels;
+    const entry = inventory.BoardPieceLevels.find(p => p.character == award.character);
+    if (!entry) inventory.BoardPieceLevels.push({ character: award.character, level });
+    else entry.level = Math.max(entry.level, level);
+};
+
 export const purchaseWithCredits = (inventory: TInventoryDocument, typeId: string): IGrantResult => {
     const entry = purchasables.find(p => p.TypeId == typeId || p.Resource == typeId);
     if (!entry) throw new Error(`${typeId} is not for sale`);
+    const award = skus[entry.Resource]?.pieceLevel;
+    if (award) {
+        const current = pieceLevel(inventory, award.character);
+        if (current < award.requires) throw new Error("previous board piece upgrade required");
+        if (current >= award.requires + award.levels) throw new Error("board piece upgrade already owned");
+    }
     if (!config.infiniteGameCredits) {
         if (inventory.gameCredits < entry.GameCredits) throw new Error("not enough credits");
         inventory.gameCredits -= entry.GameCredits;
@@ -302,6 +356,12 @@ export const purchaseWithCredits = (inventory: TInventoryDocument, typeId: strin
     }
     return grantSku(inventory, entry.Resource);
 };
+// client localizes each space separated word, so language keys can be mixed with plain text
+export const addToast = (inventory: TInventoryDocument, text: string): void => {
+    inventory.Toasts.push(text);
+    if (inventory.Toasts.length > 10) inventory.Toasts.splice(0, inventory.Toasts.length - 10);
+};
+
 // quality 1 foil, 2 gold, 3 foil gold - damn, they're good at upcycling stuff, hello Atagraph Mods!!
 const SCRAP_QUALITY = ["", "Foil", "Gold", "FoilGold"];
 
@@ -326,6 +386,9 @@ export const applyBoosts = (inventory: TInventoryDocument, xp: number): IBooster
         if (def) bonuses.push({ resource: boost.resource, count: Math.floor((xp * def.percent) / 100) + def.xpPerMatch });
         boost.matches--;
     }
+    for (const boost of inventory.ActiveBoosts) {
+        if (boost.matches <= 0) addToast(inventory, `${skus[boost.resource]?.marketName || "Booster"} used up`);
+    }
     inventory.ActiveBoosts = inventory.ActiveBoosts.filter(b => b.matches > 0);
     return bonuses;
 };
@@ -347,7 +410,7 @@ export const activeBoostsJson = (inventory: TInventoryDocument): Record<string, 
 export const grantLoginReward = (inventory: TInventoryDocument): string | undefined => {
     const today = new Date().toISOString().slice(0, 10);
     if (inventory.LoginRewardDay == today || !gameConfig.loginRewards.length) return undefined;
-    if (!inventory.ProgressionLog.some(e => e.granted.includes(LOGIN_REWARDS_FEATURE))) return undefined;
+    if (!features(inventory).includes(LOGIN_REWARDS_FEATURE)) return undefined;
     const reward = gameConfig.loginRewards[inventory.LoginRewardIndex % gameConfig.loginRewards.length];
     inventory.LoginRewardDay = today;
     inventory.LoginRewardIndex++;

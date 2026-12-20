@@ -3,7 +3,7 @@ import { Account } from "../../models/loginModel.ts";
 import { config, saveConfig, type IConfig } from "../../services/configService.ts";
 import { getInventory } from "../../services/inventoryService.ts";
 import { getParams, isObjectId } from "../../services/keystoneService.ts";
-import { catalogue, addItem, grantSku, purchasables, skus, toItem } from "../../services/storeService.ts";
+import { addItem, addToast, advanceProgression, catalogue, grantSku, purchasables, skus, toItem } from "../../services/storeService.ts";
 import { createWebuiToken, getWebuiAccount } from "../../services/webuiService.ts";
 import { logger } from "../../utils/logger.ts";
 
@@ -71,6 +71,7 @@ export const addItemsController: RequestHandler = async (req, res) => {
         owned.add(entry.resource);
         ++added;
     }
+    if (added) addToast(inventory, "Items added from the WebUI");
     await inventory.save();
     logger.info(`webui: added ${added} items to ${account.DisplayName}`);
     res.json({ added });
@@ -90,6 +91,7 @@ export const grantSkuController: RequestHandler = async (req, res) => {
     const account = await getWebuiAccount(req);
     const inventory = await getInventory(account._id.toString());
     const granted = grantSku(inventory, String(getParams(req).sku ?? ""));
+    addToast(inventory, "Reward granted from the WebUI");
     await inventory.save();
     res.json({ added: granted.items.length, notifications: granted.notifications });
 };
@@ -99,13 +101,17 @@ export const setStatsController: RequestHandler = async (req, res) => {
     const inventory = await getInventory(account._id.toString());
     const params = getParams(req);
     if (params.gameCredits !== undefined) inventory.gameCredits = Math.max(0, Math.floor(Number(params.gameCredits)) || 0);
-    if (params.playerXP !== undefined) inventory.playerXP = Math.max(0, Math.floor(Number(params.playerXP)) || 0);
+    if (params.playerXP !== undefined) {
+        inventory.playerXP = Math.max(0, Math.floor(Number(params.playerXP)) || 0);
+        advanceProgression(inventory);
+    }
     const name = String(params.DisplayName ?? "").trim();
     if (name && name != account.DisplayName) {
         if (await Account.exists({ DisplayName: name })) throw new Error("that name is taken");
         account.DisplayName = name;
         await account.save();
     }
+    addToast(inventory, "Account updated from the WebUI");
     await inventory.save();
     res.json({});
 };

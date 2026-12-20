@@ -67,6 +67,8 @@ export interface IInventoryDatabase {
     ProgressionNode: number;
     ProgressionLog: IProgressionLogEntry[];
     ActiveBoosts: IActiveBoost[];
+    BoardPieceLevels: IBoardPieceSelection[];
+    Toasts: string[];
     LoginRewardDay: string;
     LoginRewardIndex: number;
 }
@@ -130,6 +132,11 @@ const inventorySchema = new Schema<IInventoryDatabase>({
         type: [new Schema<IActiveBoost>({ resource: String, matches: Number }, { _id: false })],
         default: []
     },
+    BoardPieceLevels: {
+        type: [new Schema<IBoardPieceSelection>({ character: String, level: Number }, { _id: false })],
+        default: []
+    },
+    Toasts: { type: [String], default: [] }, // sent once with the next notification sync
     LoginRewardDay: { type: String, default: "" }, // UTC date of the last login reward
     LoginRewardIndex: { type: Number, default: 0 }
 });

@@ -2,7 +2,7 @@ import type { Request, Response } from "express";
 import type { IDeckDatabase, IItemDatabase, TInventoryDocument } from "../models/inventoryModel.ts";
 import type { TAccountDocument } from "./loginService.ts";
 import { INTRO_VIDEO_ID, findVideo } from "./videoService.ts";
-import { displayCredits } from "./storeService.ts";
+import { displayCredits, features } from "./storeService.ts";
 
 export const flatten = (prefix: string, obj: Record<string, unknown>): Record<string, unknown> => {
     const out: Record<string, unknown> = { ...obj, [prefix]: obj };
@@ -62,8 +62,8 @@ export const toProfileJson = (account: TAccountDocument, inventory: TInventoryDo
         level: inventory.boardPieceSelection?.level ?? 0
     },
     weaponUpgradeSelection: (inventory.weaponUpgradeSelection ?? []).filter(x => x !== null && typeof x == "object"),
-    features: [],
-    boardPieceLevels: []
+    features: features(inventory),
+    boardPieceLevels: inventory.BoardPieceLevels.map(p => ({ character: p.character, level: p.level }))
 });
 
 // client sends parameters in the query string, a JSON body or a form body, depending on the request
