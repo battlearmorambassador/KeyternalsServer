@@ -2,13 +2,18 @@ main { max-width: 950px; margin: 0 auto; padding: 40px 24px 80px; }
 h1 { font-weight: 300; font-size: clamp(24px, 4vw, 36px); letter-spacing: -.02em; line-height: 1.1; margin: 0 0 20px; }
 .box { padding: 18px 20px; margin: 0 0 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
 .form { display: grid; gap: 12px; max-width: 420px; }
-.form.row { max-width: none; grid-template-columns: 2fr 1fr 1fr auto; align-items: end; }
+.form.row { max-width: none; grid-template-columns: 1fr 1fr auto; align-items: end; }
+.form.row.two { grid-template-columns: 1fr auto; }
 .form label { display: grid; gap: 4px; color: var(--dim); font-size: 13px; }
 .form .check { display: flex; align-items: center; gap: 8px; color: var(--fg); font-size: 14px; }
 .err { margin: 0; color: var(--err); min-height: 1.5em; }
 .toolbar { display: flex; gap: 8px; margin: 0 0 12px; }
 .toolbar .input:first-child { flex: 1; }
 .toolbar select.input { width: auto; }
+.toolbar.wrap { flex-wrap: wrap; }
+.set { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: center; padding: 8px 16px; border-bottom: 1px solid var(--line); }
+.set:last-child { border-bottom: 0; }
+.set .path { display: block; font: 11.5px var(--mono); color: var(--faint); }
 .list { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .list:empty::before { content: "Nothing here"; display: block; padding: 14px 16px; color: var(--dim); }
 .grp { padding: 8px 16px; background: var(--panel); border-bottom: 1px solid var(--line); color: var(--faint); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }

@@ -3,11 +3,27 @@ import { Account } from "../../models/loginModel.ts";
 import { config, saveConfig, type IConfig } from "../../services/configService.ts";
 import { getInventory } from "../../services/inventoryService.ts";
 import { getParams, isObjectId } from "../../services/keystoneService.ts";
-import { addItem, addToast, advanceProgression, catalogue, grantSku, purchasables, skus, toItem } from "../../services/storeService.ts";
+import {
+    addItem,
+    addToast,
+    advanceProgression,
+    catalogue,
+    consumeNotification,
+    grantSku,
+    maxPieceLevels,
+    purchasables,
+    skus,
+    toItem,
+    unlockFeatures,
+    unlockPieces
+} from "../../services/storeService.ts";
 import { createWebuiToken, getWebuiAccount } from "../../services/webuiService.ts";
 import { logger } from "../../utils/logger.ts";
 
 const byResource = new Map(catalogue.map(it => [it.resource, it]));
+
+const cardSetOf = (resource: string): string => /^\/Keystone\/CardSet\/([^/]+)\//.exec(resource)?.[1] ?? "";
+const cardSets = [...new Set(catalogue.map(it => cardSetOf(it.resource)).filter(Boolean))].sort();
 
 const EDITABLE_CONFIG = ["autoCreateAccount", "startingGameCredits", "infiniteGameCredits"] as const;
 
@@ -36,7 +52,7 @@ export const catalogueController: RequestHandler = (_req, res) => {
         .filter(([, s]) => s.items.length || s.decks.length || s.packs.length || s.random.length || s.choice || s.gameCredits)
         .map(([resource]) => ({ resource, name: names.get(resource) ?? resource.split("/").pop() }))
         .sort((a, b) => (a.name! < b.name! ? -1 : 1));
-    res.json({ items: catalogue, skus: packs });
+    res.json({ items: catalogue.map(it => ({ ...it, cardSet: cardSetOf(it.resource) })), skus: packs, cardSets });
 };
 
 export const inventoryController: RequestHandler = async (req, res) => {
@@ -47,6 +63,12 @@ export const inventoryController: RequestHandler = async (req, res) => {
         email: account.email,
         gameCredits: inventory.gameCredits,
         playerXP: inventory.playerXP,
+        pending: inventory.Notifications.length,
+        pieces: [...maxPieceLevels].map(([character, max]) => ({
+            character,
+            max,
+            level: inventory.BoardPieceLevels.find(p => p.character == character)?.level ?? 0
+        })),
         items: inventory.Items.map(it => ({
             id: it._id.toString(),
             resource: it.resource,
@@ -62,6 +84,7 @@ export const addItemsController: RequestHandler = async (req, res) => {
     const wanted = (getParams(req).items ?? []) as { resource: string; quality?: number }[];
     const owned = new Set(inventory.Items.map(it => it.resource));
     let added = 0;
+    let lastName = "";
     for (const w of wanted) {
         const entry = byResource.get(w.resource);
         if (!entry) continue;
@@ -69,9 +92,10 @@ export const addItemsController: RequestHandler = async (req, res) => {
         if (entry.concreteType == "/Keystone/Game/KeystoneCharacter") addItem(inventory, { items: [], notifications: 0 }, entry, 0);
         else inventory.Items.push(toItem(entry, Math.max(0, Math.min(3, Number(w.quality ?? 0)))));
         owned.add(entry.resource);
+        lastName = entry.name;
         ++added;
     }
-    if (added) addToast(inventory, "Items added from the WebUI");
+    if (added) addToast(inventory, added == 1 ? `Added ${lastName}` : `Added ${added} items`);
     await inventory.save();
     logger.info(`webui: added ${added} items to ${account.DisplayName}`);
     res.json({ added });
@@ -90,10 +114,34 @@ export const removeItemsController: RequestHandler = async (req, res) => {
 export const grantSkuController: RequestHandler = async (req, res) => {
     const account = await getWebuiAccount(req);
     const inventory = await getInventory(account._id.toString());
-    const granted = grantSku(inventory, String(getParams(req).sku ?? ""));
-    addToast(inventory, "Reward granted from the WebUI");
+    const path = String(getParams(req).sku ?? "");
+    const granted = grantSku(inventory, path);
+    const name = skus[path]?.marketName || (path.split("/").pop() ?? "").replace(/([a-z])([A-Z])/g, "$1 $2");
+    addToast(inventory, `${name} Granted`);
     await inventory.save();
     res.json({ added: granted.items.length, notifications: granted.notifications });
+};
+
+export const openPacksController: RequestHandler = async (req, res) => {
+    const account = await getWebuiAccount(req);
+    const inventory = await getInventory(account._id.toString());
+    const opened = inventory.Notifications.length;
+    let added = 0;
+    // whatever opening adds
+    for (let i = 0; inventory.Notifications.length && i < 500; i++) {
+        const n = inventory.Notifications[0];
+        added += consumeNotification(inventory, n._id.toString(), n.GuaranteedItems.map((_, k) => k)).items.length;
+    }
+    if (opened) {
+        // one toast until the game picks it up
+        const pending = inventory.Toasts.find(t => / Packs? Opened$/.test(t));
+        const total = opened + (pending ? parseInt(pending) || 0 : 0);
+        inventory.Toasts = inventory.Toasts.filter(t => t != pending);
+        addToast(inventory, `${total} ${total == 1 ? "Pack" : "Packs"} Opened`);
+    }
+    await inventory.save();
+    logger.info(`webui: opened ${opened} packs for ${account.DisplayName}, ${added} new items`);
+    res.json({ opened, added });
 };
 
 export const setStatsController: RequestHandler = async (req, res) => {
@@ -105,15 +153,59 @@ export const setStatsController: RequestHandler = async (req, res) => {
         inventory.playerXP = Math.max(0, Math.floor(Number(params.playerXP)) || 0);
         advanceProgression(inventory);
     }
-    const name = String(params.DisplayName ?? "").trim();
-    if (name && name != account.DisplayName) {
-        if (await Account.exists({ DisplayName: name })) throw new Error("that name is taken");
-        account.DisplayName = name;
-        await account.save();
-    }
     addToast(inventory, "Account updated from the WebUI");
     await inventory.save();
     res.json({});
+};
+
+export const renameController: RequestHandler = async (req, res) => {
+    const account = await getWebuiAccount(req);
+    const name = String(getParams(req).DisplayName ?? "").trim();
+    if (!name) throw new Error("name is empty");
+    if (name.length > 24) throw new Error("name is longer than 24 characters");
+    if (name != account.DisplayName) {
+        if (await Account.exists({ DisplayName: name, _id: { $ne: account._id } })) throw new Error("that name is taken");
+        logger.info(`webui: ${account.DisplayName} renamed to ${name}`);
+        account.DisplayName = name;
+        await account.save();
+    }
+    res.json({ DisplayName: name });
+};
+
+const unlockLabel = (kind: string, set: string): string => {
+    if (kind == "everything") return set ? `all ${set} items` : "everything";
+    if (kind == "features") return "deck builder and daily rewards";
+    const what = kind == "pieces" ? "board piece colors" : kind.toLowerCase();
+    return `${set ? set : "all"} ${what}`;
+};
+
+export const unlockController: RequestHandler = async (req, res) => {
+    const account = await getWebuiAccount(req);
+    const inventory = await getInventory(account._id.toString());
+    const params = getParams(req);
+    const kind = String(params.kind ?? "");
+    const set = String(params.cardSet ?? "");
+    const quality = Math.max(0, Math.min(3, Number(params.quality ?? 0) || 0));
+    const inSet = (resource: string): boolean => !set || cardSetOf(resource) == set;
+    const all = kind == "everything";
+    const pieces = all || kind == "pieces";
+
+    const owned = new Set(inventory.Items.map(it => it.resource));
+    let added = 0;
+    for (const entry of catalogue) {
+        if (owned.has(entry.resource) || !inSet(entry.resource)) continue;
+        if (!all && entry.category != kind && !(pieces && maxPieceLevels.has(entry.resource))) continue;
+        addItem(inventory, { items: [], notifications: 0 }, entry, entry.category == "Cards" ? quality : 0);
+        owned.add(entry.resource);
+        ++added;
+    }
+    if (pieces) unlockPieces(inventory, [...maxPieceLevels.keys()].filter(inSet));
+    if ((all && !set) || kind == "features") added += unlockFeatures(inventory);
+
+    addToast(inventory, `Unlocked ${unlockLabel(kind, set)}`);
+    await inventory.save();
+    logger.info(`webui: unlocked ${kind}${set ? " (" + set + ")" : ""} for ${account.DisplayName}, ${added} new items`);
+    res.json({ added });
 };
 
 export const getConfigController: RequestHandler = async (req, res) => {

@@ -7,9 +7,12 @@ import {
     inventoryController,
     loginController,
     logoutController,
+    openPacksController,
     removeItemsController,
+    renameController,
     setConfigController,
-    setStatsController
+    setStatsController,
+    unlockController
 } from "../controllers/custom/webuiController.ts";
 
 export const customRouter = express.Router();
@@ -21,6 +24,9 @@ customRouter.post("/inventory", inventoryController);
 customRouter.post("/addItems", addItemsController);
 customRouter.post("/removeItems", removeItemsController);
 customRouter.post("/grantSku", grantSkuController);
+customRouter.post("/openPacks", openPacksController);
 customRouter.post("/setStats", setStatsController);
+customRouter.post("/rename", renameController);
+customRouter.post("/unlock", unlockController);
 customRouter.post("/getConfig", getConfigController);
 customRouter.post("/setConfig", setConfigController);

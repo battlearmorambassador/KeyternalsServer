@@ -47,7 +47,7 @@ export const loginController: RequestHandler = async (req, res) => {
         Nonce: account.Nonce,
         DisplayName: account.DisplayName,
         BuildLabel: BUILD_LABEL,
-        NRS: [config.myAddress],
+        NRS: [`${config.myAddress}:${config.nrsPort}`],
         IRC: [config.myAddress],
         CountryCode: "US",
         IsMinor: false,

@@ -23,18 +23,29 @@ import {
     resetAccountController,
     updateProfileController
 } from "../controllers/api/profileController.ts";
-import { hostSessionController } from "../controllers/api/sessionController.ts";
+import {
+    deleteSessionController,
+    findSessionsController,
+    getNewRewardSeedController,
+    hostSessionController,
+    joinSessionController,
+    updateSessionController
+} from "../controllers/api/sessionController.ts";
 import { createGameController, notifyResultController, updateGameLogController } from "../controllers/api/gameController.ts";
 import {
     acceptController,
     aggregateSessionsController,
-    findSessionsController,
     reportPlayerController,
     uploadController,
-    getAccountIdController,
-    getFriendsController,
     getVideoStreamController
 } from "../controllers/api/miscController.ts";
+import {
+    addFriendController,
+    addPendingFriendController,
+    getAccountIdController,
+    getFriendsController,
+    removeFriendController
+} from "../controllers/api/friendController.ts";
 
 const apiRouter = express.Router();
 
@@ -70,26 +81,27 @@ route("keystoneUpdateGameLog", updateGameLogController);
 route("keystoneNotifyResult", notifyResultController);
 
 route("getFriends", getFriendsController);
+route("addPendingFriend", addPendingFriendController);
+route("addFriend", addFriendController);
+route("removeFriend", removeFriendController);
 route("getVideoStream", getVideoStreamController);
 route("getAccountId", getAccountIdController);
 route("findSessions", findSessionsController);
 route("keystoneFindSessions", findSessionsController);
 route("aggregateSessions", aggregateSessionsController);
 route("hostSession", hostSessionController);
+route("updateSession", updateSessionController);
+route("deleteSession", deleteSessionController);
+route("joinSession", joinSessionController);
+route("getNewRewardSeed", getNewRewardSeedController);
 route("upload", uploadController);
 route("keystoneReportPlayer", reportPlayerController);
 
 for (const name of [
-    "addFriend",
-    "addFriends",
-    "addPendingFriend",
-    "removeFriend",
+    "addFriends", // steam friends
     "keystoneUpdateAssetInfo", // developer tool that uploads package metadata
     "heartbeat",
-    "joinSession",
     "leaveSession",
-    "updateSession",
-    "deleteSession",
     "verifyForceJoinSession"
 ]) {
     route(name, acceptController);

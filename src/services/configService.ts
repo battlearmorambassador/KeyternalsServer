@@ -6,6 +6,7 @@ export interface IConfig {
     bindAddress: string;
     httpPort: number;
     myAddress: string;
+    nrsPort: number; // the game binds 4950 itself
     autoCreateAccount: boolean;
     logRequestBodies: boolean;
     startingGameCredits: number;
@@ -19,6 +20,7 @@ export const config: IConfig = {
     bindAddress: "0.0.0.0",
     httpPort: 8780,
     myAddress: "127.0.0.1",
+    nrsPort: 4970,
     autoCreateAccount: true,
     logRequestBodies: false,
     startingGameCredits: 0,

@@ -337,6 +337,28 @@ const raisePieceLevel = (inventory: TInventoryDocument, award: NonNullable<ISku[
     else entry.level = Math.max(entry.level, level);
 };
 
+// highest level each character's board piece can reach
+export const maxPieceLevels = new Map<string, number>();
+for (const sku of Object.values(skus)) {
+    const p = sku.pieceLevel;
+    if (p) maxPieceLevels.set(p.character, Math.max(maxPieceLevels.get(p.character) ?? 0, p.requires + p.levels));
+}
+
+export const unlockPieces = (inventory: TInventoryDocument, characters: string[]): void => {
+    for (const character of characters) {
+        const max = maxPieceLevels.get(character);
+        if (max) raisePieceLevel(inventory, { character, levels: max, requires: 0 });
+    }
+};
+
+export const FEATURE_SKUS = [`${FEATURES}DeckEditor`, LOGIN_REWARDS_FEATURE];
+
+export const unlockFeatures = (inventory: TInventoryDocument): number => {
+    const missing = FEATURE_SKUS.filter(f => !features(inventory).includes(f));
+    for (const f of missing) addItem(inventory, newResult(), { resource: f, concreteType: FEATURE_TYPE }, 0);
+    return missing.length;
+};
+
 export const purchaseWithCredits = (inventory: TInventoryDocument, typeId: string): IGrantResult => {
     const entry = purchasables.find(p => p.TypeId == typeId || p.Resource == typeId);
     if (!entry) throw new Error(`${typeId} is not for sale`);
@@ -358,6 +380,7 @@ export const purchaseWithCredits = (inventory: TInventoryDocument, typeId: strin
 };
 // client localizes each space separated word, so language keys can be mixed with plain text
 export const addToast = (inventory: TInventoryDocument, text: string): void => {
+    if (inventory.Toasts.includes(text)) return;
     inventory.Toasts.push(text);
     if (inventory.Toasts.length > 10) inventory.Toasts.splice(0, inventory.Toasts.length - 10);
 };

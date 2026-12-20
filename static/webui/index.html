@@ -16,6 +16,7 @@
   <nav class="tabs bar-center" id="tabs" hidden>
     <button data-tab="inventory" class="on">Inventory</button>
     <button data-tab="add">Add items</button>
+    <button data-tab="unlock">Unlock</button>
     <button data-tab="packs">Packs</button>
     <button data-tab="server">Server</button>
   </nav>
@@ -38,8 +39,11 @@
 
   <section id="inventory" class="view" hidden>
     <h1>Inventory</h1>
+    <form id="rename" class="box form row two">
+      <label>Display name<input class="input" name="DisplayName" maxlength="24" required></label>
+      <button class="btn btn-primary">Rename</button>
+    </form>
     <form id="stats" class="box form row">
-      <label>Display name<input class="input" name="DisplayName"></label>
       <label>Credits<input class="input" name="gameCredits" type="number" min="0"></label>
       <label>XP<input class="input" name="playerXP" type="number" min="0"></label>
       <button class="btn btn-primary">Save</button>
@@ -70,6 +74,28 @@
     <div id="add-list" class="list"></div>
   </section>
 
+  <section id="unlock" class="view" hidden>
+    <h1>Unlock</h1>
+    <div class="toolbar">
+      <select class="input" id="unlock-quality">
+        <option value="0">Cards at quality 0</option>
+        <option value="1">Cards at quality 1</option>
+        <option value="2">Cards at quality 2</option>
+        <option value="3">Cards at quality 3</option>
+      </select>
+    </div>
+    <div class="toolbar wrap" id="unlock-all">
+      <button class="btn btn-primary" data-kind="everything">Everything</button>
+      <button class="btn" data-kind="Characters">All characters</button>
+      <button class="btn" data-kind="Cards">All cards</button>
+      <button class="btn" data-kind="Portraits">All portraits</button>
+      <button class="btn" data-kind="Weapon skins">All weapon skins</button>
+      <button class="btn" data-kind="pieces">All board pieces and colors</button>
+      <button class="btn" data-kind="features">Deck builder and daily rewards</button>
+    </div>
+    <div id="unlock-sets" class="list"></div>
+  </section>
+
   <section id="packs" class="view" hidden>
     <h1>Packs</h1>
     <p class="muted">Grants a SKU the same way a store purchase or board reward does, without spending credits. Packs and choices show up in game to open.</p>
@@ -77,6 +103,10 @@
       <select class="input" id="pack-sku"></select>
       <button class="btn btn-primary">Grant</button>
     </form>
+    <div class="toolbar">
+      <button class="btn" id="open-packs">Open all pending</button>
+      <span class="muted small" id="pending"></span>
+    </div>
   </section>
 
   <section id="server" class="view" hidden>
@@ -89,7 +119,7 @@
     </form>
   </section>
 
-  <p class="muted small" id="hint" hidden>The game picks up changes the next time it syncs the inventory. Reopen the menu or log in again.</p>
+  <p class="muted small" id="hint" hidden>The game picks up changes when you switch back to its main menu. XP, name and board pieces can take up to 15 seconds.</p>
 </main>
 <div id="toast" hidden></div>
 <script src="whirlpool-js.min.js"></script>

@@ -20,21 +20,6 @@ export const uploadController: RequestHandler = (_req, res) => {
     ok(res);
 };
 
-export const getFriendsController: RequestHandler = async (req, res) => {
-    await getAccountForRequest(req);
-    res.json({ ActiveAvatarImageType: "", Current: [], IncomingFriendRequests: [], OutgoingFriendRequests: [] });
-};
-
-export const getAccountIdController: RequestHandler = (_req, res) => {
-    res.status(400).json({ error: "not found" });
-};
-
-export const findSessionsController: RequestHandler = (req, res) => {
-    const params = getParams(req);
-    // Must be exactly these two keys: any other key makes the client reject the reply as "Bad data".
-    res.json({ queryId: Number(params.queryId ?? 0), Sessions: [] }); // With no sessions found, Quick Match hosts its own lobby.
-};
-
 export const getVideoStreamController: RequestHandler = (req, res) => {
     const videoId = String(req.query.videoid ?? "");
     const video = findVideo(videoId);

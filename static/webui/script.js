@@ -110,14 +110,45 @@ const renderInventory = () => {
 
 const loadInventory = async () => {
     inventory = await call("inventory");
+    $("rename").elements.DisplayName.value = inventory.DisplayName;
     const f = $("stats").elements;
-    f.DisplayName.value = inventory.DisplayName;
     f.gameCredits.value = inventory.gameCredits;
     f.playerXP.value = inventory.playerXP;
     session.DisplayName = inventory.DisplayName;
     $("who-name").textContent = inventory.DisplayName;
+    $("pending").textContent = inventory.pending ? `${inventory.pending} waiting to be opened` : "Nothing waiting to be opened";
     renderInventory();
+    renderSets();
 };
+
+const renderSets = () => {
+    const owned = new Set(inventory.items.map(i => i.resource));
+    $("unlock-sets").replaceChildren(
+        ...catalogue.cardSets.map(set => {
+            const items = catalogue.items.filter(i => i.cardSet == set);
+            const pieces = inventory.pieces.filter(p => p.character.split("/")[3] == set && owned.has(p.character));
+            const el = document.createElement("div");
+            el.className = "set";
+            el.innerHTML = `<span><span class="nm"></span><span class="path"></span></span><button class="btn">Add all</button><button class="btn">All colors</button>`;
+            el.querySelector(".nm").textContent = set;
+            el.querySelector(".path").textContent =
+                `${items.filter(i => owned.has(i.resource)).length}/${items.length} owned` +
+                pieces.map(p => `, ${nameOf(p.character)} piece ${p.level}/${p.max}`).join("");
+            const [all, colors] = el.querySelectorAll("button");
+            all.addEventListener("click", () => unlock("everything", set));
+            colors.addEventListener("click", () => unlock("pieces", set));
+            return el;
+        })
+    );
+};
+
+const unlock = (kind, cardSet) =>
+    run(async () => {
+        const { added } = await call("unlock", { kind, cardSet, quality: Number($("unlock-quality").value) });
+        await loadInventory();
+        renderCatalogue();
+        toast(added ? `Unlocked ${added} new item${added == 1 ? "" : "s"}` : "Unlocked");
+    });
 
 const shownCatalogue = () => {
     const q = $("add-search").value;
@@ -201,11 +232,22 @@ $("inv-remove").addEventListener("click", () =>
     }, "Removed")
 );
 
+$("unlock-all").addEventListener("click", e => e.target.dataset.kind && unlock(e.target.dataset.kind));
+
+$("rename").addEventListener("submit", e => {
+    e.preventDefault();
+    run(async () => {
+        await call("rename", { DisplayName: e.target.elements.DisplayName.value });
+        await loadInventory();
+        localStorage.setItem("session", JSON.stringify(session));
+    }, "Renamed");
+});
+
 $("stats").addEventListener("submit", e => {
     e.preventDefault();
     const f = e.target.elements;
     run(async () => {
-        await call("setStats", { DisplayName: f.DisplayName.value, gameCredits: f.gameCredits.value, playerXP: f.playerXP.value });
+        await call("setStats", { gameCredits: f.gameCredits.value, playerXP: f.playerXP.value });
         await loadInventory();
     }, "Saved");
 });
@@ -218,6 +260,15 @@ $("pack").addEventListener("submit", e => {
         toast(notifications ? `Granted, ${notifications} to open in game` : `Granted, ${added} new item${added == 1 ? "" : "s"}`);
     });
 });
+
+$("open-packs").addEventListener("click", () =>
+    run(async () => {
+        const { opened, added } = await call("openPacks");
+        await loadInventory();
+        renderCatalogue();
+        toast(opened ? `${opened} ${opened == 1 ? "pack" : "packs"} opened, ${added} new item${added == 1 ? "" : "s"}` : "Nothing to open");
+    })
+);
 
 $("config").addEventListener("submit", e => {
     e.preventDefault();

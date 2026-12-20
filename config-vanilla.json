@@ -6,6 +6,7 @@
   "bindAddress": "0.0.0.0",
   "httpPort": 8780,
   "myAddress": "127.0.0.1",
+  "nrsPort": 4970,
   "autoCreateAccount": true,
   "logRequestBodies": false,
   "startingGameCredits": 0,
