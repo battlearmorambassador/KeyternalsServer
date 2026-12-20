@@ -1,12 +1,5 @@
 [
   {
-    "resource": "/Keystone/CardSet/Bristle/Card/BristleBarkwall",
-    "concreteType": "/Keystone/Game/KeystoneCard",
-    "category": "Cards",
-    "name": "Bristle Barkwall",
-    "rarity": "CommonRarity"
-  },
-  {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleBuffDeadwood",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
@@ -147,13 +140,6 @@
     "rarity": "UncommonRarity"
   },
   {
-    "resource": "/Keystone/CardSet/Bristle/Card/BristleSapShield",
-    "concreteType": "/Keystone/Game/KeystoneCard",
-    "category": "Cards",
-    "name": "Bristle Sap Shield",
-    "rarity": "CommonRarity"
-  },
-  {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleSiegeBoulder",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
@@ -172,13 +158,6 @@
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
     "name": "Bristle Trample",
-    "rarity": "CommonRarity"
-  },
-  {
-    "resource": "/Keystone/CardSet/Bristle/Card/BristleVineCage",
-    "concreteType": "/Keystone/Game/KeystoneCard",
-    "category": "Cards",
-    "name": "Bristle Vine Cage",
     "rarity": "CommonRarity"
   },
   {
@@ -385,13 +364,6 @@
     "rarity": "CommonRarity"
   },
   {
-    "resource": "/Keystone/CardSet/Nautica/Card/NauticaOctopus",
-    "concreteType": "/Keystone/Game/KeystoneCard",
-    "category": "Cards",
-    "name": "Nautica Octopus",
-    "rarity": "CommonRarity"
-  },
-  {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpBident",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
@@ -509,13 +481,6 @@
     "category": "Cards",
     "name": "Nautica Power Up Whale Of ATime",
     "rarity": "RareRarity"
-  },
-  {
-    "resource": "/Keystone/CardSet/Nautica/Card/NauticaSeaStar",
-    "concreteType": "/Keystone/Game/KeystoneCard",
-    "category": "Cards",
-    "name": "Nautica Sea Star",
-    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaTidesReturn",

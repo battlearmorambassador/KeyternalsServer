@@ -384,6 +384,14 @@
     "DiscountGameCredits": 850
   },
   {
+    "Name": "DoublePreviousGameXP",
+    "TypeId": "/Keystone/Skus/DoublePreviousGameXP",
+    "ConcreteType": "/Keystone/Game/KeystoneSku",
+    "Resource": "/Keystone/Skus/DoublePreviousGameXP",
+    "GameCredits": 100,
+    "DiscountGameCredits": 100
+  },
+  {
     "Name": "BristleGamePieceA",
     "TypeId": "/Keystone/Skus/GamePieces/BristleGamePieceA",
     "ConcreteType": "/Keystone/Skus/KeystoneGamePiece",

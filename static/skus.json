@@ -105987,7 +105987,8 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "lastGameXpMultiple": 1
     },
     "/Keystone/Skus/Founders/FoundersA": {
       "name": "FoundersA",
