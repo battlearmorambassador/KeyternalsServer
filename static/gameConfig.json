@@ -1,0 +1,20 @@
+{
+  "scrap": {
+    "XP": {
+      "CommonRarity": 80,
+      "UncommonRarity": 200,
+      "RareRarity": 1000,
+      "LegendaryRarity": 4000
+    },
+    "XP MULTIPLIER": {
+      "Foil": 1.2,
+      "Gold": 1.25,
+      "FoilGold": 1.5
+    }
+  },
+  "loginRewards": [
+    "/Keystone/Skus/LoginRewards/RidgeOs100x5XpBooster",
+    "/Keystone/Skus/LoginRewards/NatchOs100x5XpBooster",
+    "/Keystone/Skus/LoginRewards/PuffOs100x5XpBooster"
+  ]
+}

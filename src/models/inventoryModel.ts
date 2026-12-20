@@ -42,6 +42,11 @@ export interface IProgressionLogEntry {
     timestamp: Date;
 }
 
+export interface IActiveBoost {
+    resource: string;
+    matches: number;
+}
+
 export interface IBoardPieceSelection {
     character: string;
     level: number;
@@ -61,6 +66,9 @@ export interface IInventoryDatabase {
     Notifications: INotificationDatabase[];
     ProgressionNode: number;
     ProgressionLog: IProgressionLogEntry[];
+    ActiveBoosts: IActiveBoost[];
+    LoginRewardDay: string;
+    LoginRewardIndex: number;
 }
 
 const itemSchema = new Schema<IItemDatabase>({
@@ -117,7 +125,13 @@ const inventorySchema = new Schema<IInventoryDatabase>({
     DeckOrder: { type: [Schema.Types.ObjectId], default: [] },
     Notifications: { type: [notificationSchema], default: [] },
     ProgressionNode: { type: Number, default: 0 },
-    ProgressionLog: { type: [progressionLogSchema], default: [] }
+    ProgressionLog: { type: [progressionLogSchema], default: [] },
+    ActiveBoosts: {
+        type: [new Schema<IActiveBoost>({ resource: String, matches: Number }, { _id: false })],
+        default: []
+    },
+    LoginRewardDay: { type: String, default: "" }, // UTC date of the last login reward
+    LoginRewardIndex: { type: Number, default: 0 }
 });
 
 export const Inventory = model<IInventoryDatabase>("Inventory", inventorySchema);

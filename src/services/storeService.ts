@@ -2,6 +2,7 @@ import fs from "node:fs";
 import { Types } from "mongoose";
 import type { IItemDatabase, INotificationItem, TInventoryDocument } from "../models/inventoryModel.ts";
 import { config } from "./configService.ts";
+import { flatten } from "./keystoneService.ts";
 
 interface ISkuItem {
     resource: string;
@@ -20,6 +21,7 @@ interface ISku {
     gameCredits: number;
     levelUps: number;
     substitute: string;
+    boost?: { name: string; cardSet: string; matches: number; percent: number; xpPerMatch: number };
 }
 
 interface IDeckDefinition {
@@ -35,6 +37,7 @@ export interface ICatalogueItem {
     concreteType: string;
     category: string;
     name: string;
+    rarity?: string;
 }
 
 export interface IPurchasable {
@@ -85,6 +88,11 @@ const skuData = readJson<{
 }>("static/skus.json");
 export const skus = skuData.skus;
 export const boardNodes = readJson<IBoardNode[]>("static/progression.json");
+const gameConfig = readJson<{
+    scrap: { XP: Record<string, number>; "XP MULTIPLIER": Record<string, number> };
+    loginRewards: string[];
+}>("static/gameConfig.json");
+const LOGIN_REWARDS_FEATURE = "/Keystone/Skus/Features/LoginRewards";
 
 const ONE_OF_A_KIND = new Set(["/Keystone/Game/KeystoneCharacter", "/Keystone/Game/KeystonePortrait"]);
 
@@ -181,6 +189,8 @@ export const grantSku = (
         return grantSku(inventory, sku.substitute, result, depth + 1);
     }
 
+    if (sku.boost) inventory.ActiveBoosts.push({ resource: skuPath, matches: sku.boost.matches });
+
     const before = result.items.length;
     for (const it of sku.items) addItem(inventory, result, it, 0);
     for (const deck of sku.decks) addDeck(inventory, result, deck);
@@ -254,6 +264,16 @@ export const advanceProgression = (inventory: TInventoryDocument): number => {
         if (sku) {
             grantSku(inventory, node.sku, undefined, 0, level);
             granted++;
+            if (sku.choice == 0 && sku.levelUps == 0) {
+                inventory.Notifications.push({
+                    _id: new Types.ObjectId(),
+                    Resource: node.sku,
+                    GuaranteedItems: [],
+                    GuaranteedItemChoice: 0,
+                    RandomItems: [],
+                    Level: level
+                });
+            } // client reloads XP only after consuming a notification
         }
     }
     return granted;
@@ -281,4 +301,64 @@ export const purchaseWithCredits = (inventory: TInventoryDocument, typeId: strin
         return newResult();
     }
     return grantSku(inventory, entry.Resource);
+};
+// quality 1 foil, 2 gold, 3 foil gold - damn, they're good at upcycling stuff, hello Atagraph Mods!!
+const SCRAP_QUALITY = ["", "Foil", "Gold", "FoilGold"];
+
+export const scrapXp = (item: IItemDatabase): number => {
+    const rarity = catalogue.find(c => c.resource == item.resource)?.rarity;
+    if (!rarity) return 0;
+    const base = gameConfig.scrap.XP[rarity] ?? 0;
+    const multiplier = gameConfig.scrap["XP MULTIPLIER"][SCRAP_QUALITY[item.quality] ?? ""] ?? 1;
+    return Math.floor(base * multiplier);
+};
+
+export interface IBoosterBonus {
+    resource: string;
+    count: number;
+}
+
+// applies to completed matches and uses up one match per boost
+export const applyBoosts = (inventory: TInventoryDocument, xp: number): IBoosterBonus[] => {
+    const bonuses: IBoosterBonus[] = [];
+    for (const boost of inventory.ActiveBoosts) {
+        const def = skus[boost.resource]?.boost;
+        if (def) bonuses.push({ resource: boost.resource, count: Math.floor((xp * def.percent) / 100) + def.xpPerMatch });
+        boost.matches--;
+    }
+    inventory.ActiveBoosts = inventory.ActiveBoosts.filter(b => b.matches > 0);
+    return bonuses;
+};
+
+export const activeBoostsJson = (inventory: TInventoryDocument): Record<string, unknown>[] =>
+    inventory.ActiveBoosts.map(b => {
+        const def = skus[b.resource]?.boost;
+        return flatten("activeBoost", {
+            resource: b.resource,
+            BoostName: def?.name ?? "",
+            BoostCardSet: def?.cardSet ?? "",
+            BoostMatchCount: b.matches,
+            BoostXPMultiplierPercent: def?.percent ?? 0,
+            BoostXPPerMatch: def?.xpPerMatch ?? 0
+        });
+    });
+
+// one booster per UTC day once the board unlocks the feature, cycling through the config list
+export const grantLoginReward = (inventory: TInventoryDocument): string | undefined => {
+    const today = new Date().toISOString().slice(0, 10);
+    if (inventory.LoginRewardDay == today || !gameConfig.loginRewards.length) return undefined;
+    if (!inventory.ProgressionLog.some(e => e.granted.includes(LOGIN_REWARDS_FEATURE))) return undefined;
+    const reward = gameConfig.loginRewards[inventory.LoginRewardIndex % gameConfig.loginRewards.length];
+    inventory.LoginRewardDay = today;
+    inventory.LoginRewardIndex++;
+    grantSku(inventory, reward);
+    inventory.Notifications.push({
+        _id: new Types.ObjectId(),
+        Resource: reward,
+        GuaranteedItems: [],
+        GuaranteedItemChoice: 0,
+        RandomItems: [],
+        Level: -1
+    });
+    return reward;
 };

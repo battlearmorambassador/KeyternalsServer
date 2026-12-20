@@ -3,985 +3,1149 @@
     "resource": "/Keystone/CardSet/Bristle/Card/BristleBarkwall",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Barkwall"
+    "name": "Bristle Barkwall",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleBuffDeadwood",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Buff Deadwood"
+    "name": "Bristle Buff Deadwood",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleBuffDebrisBoost",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Buff Debris Boost"
+    "name": "Bristle Buff Debris Boost",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleBuffLastingWalls",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Buff Lasting Walls"
+    "name": "Bristle Buff Lasting Walls",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePickUpLogClub",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Pick Up Log Club"
+    "name": "Bristle Pick Up Log Club",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePickUpPlantHands",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Pick Up Plant Hands"
+    "name": "Bristle Pick Up Plant Hands",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePickUpWoodHammer",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Pick Up Wood Hammer"
+    "name": "Bristle Pick Up Wood Hammer",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePickupRock",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Pickup Rock"
+    "name": "Bristle Pickup Rock",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePickupSpearSeed",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Pickup Spear Seed"
+    "name": "Bristle Pickup Spear Seed",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePickupSwarmBomb",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Pickup Swarm Bomb"
+    "name": "Bristle Pickup Swarm Bomb",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePlacementSeedling",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Placement Seedling"
+    "name": "Bristle Placement Seedling",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpDecay",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Decay"
+    "name": "Bristle Power Up Decay",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/PowerUpHardened",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Hardened"
+    "name": "Bristle Power Up Hardened",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpImprovedWalls",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Improved Walls"
+    "name": "Bristle Power Up Improved Walls",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpMadMortar",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Mad Mortar"
+    "name": "Bristle Power Up Mad Mortar",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpRegenRoot",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Regen Root"
+    "name": "Bristle Power Up Regen Root",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpRevengeOfTheForest",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Revenge Of The Forest"
+    "name": "Bristle Power Up Revenge Of The Forest",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpThorny",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Thorny"
+    "name": "Bristle Power Up Thorny",
+    "rarity": "LegendaryRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpThornyWalls",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Thorny Walls"
+    "name": "Bristle Power Up Thorny Walls",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpTremorSteps",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Tremor Steps"
+    "name": "Bristle Power Up Tremor Steps",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristlePowerUpWrecklessWalls",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Power Up Wreckless Walls"
+    "name": "Bristle Power Up Wreckless Walls",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleSapShield",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Sap Shield"
+    "name": "Bristle Sap Shield",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleSiegeBoulder",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Siege Boulder"
+    "name": "Bristle Siege Boulder",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleSiegeSeed",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Siege Seed"
+    "name": "Bristle Siege Seed",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleTrample",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Trample"
+    "name": "Bristle Trample",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Card/BristleVineCage",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Bristle Vine Cage"
+    "name": "Bristle Vine Cage",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/BuffExtendedClip",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Buff Extended Clip"
+    "name": "Generic Buff Extended Clip",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/BuffPump",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Buff Pump"
+    "name": "Generic Buff Pump",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/BuffRapidReload",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Buff Rapid Reload"
+    "name": "Generic Buff Rapid Reload",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/BuffRecall",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Buff Recall"
+    "name": "Generic Buff Recall",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/BuffReturn",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Buff Return"
+    "name": "Generic Buff Return",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/BuffTrailBlazer",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Buff Trail Blazer"
+    "name": "Generic Buff Trail Blazer",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/BuffVeiledReturn",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Buff Veiled Return"
+    "name": "Generic Buff Veiled Return",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/EmptyPlaceholder",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Empty Placeholder"
+    "name": "Generic Empty Placeholder",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/PowerUpAdditionalPlaceable",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Power Up Additional Placeable"
+    "name": "Generic Power Up Additional Placeable",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/PowerUpReinforce",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Power Up Reinforce"
+    "name": "Generic Power Up Reinforce",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/PowerUpSteadyHand",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Power Up Steady Hand"
+    "name": "Generic Power Up Steady Hand",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/PowerUpUltiplier",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Power Up Ultiplier"
+    "name": "Generic Power Up Ultiplier",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Generic/Card/VeilSleeveCard",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Generic Veil Sleeve Card"
+    "name": "Generic Veil Sleeve Card",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericAssault/Card/BuffBallisticFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericAssault Buff Ballistic Focus"
+    "name": "GenericAssault Buff Ballistic Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericAssault/Card/BuffEnergyFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericAssault Buff Energy Focus"
+    "name": "GenericAssault Buff Energy Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericAssault/Card/BuffExplosiveFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericAssault Buff Explosive Focus"
+    "name": "GenericAssault Buff Explosive Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericAssault/Card/BuffMeleeFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericAssault Buff Melee Focus"
+    "name": "GenericAssault Buff Melee Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericControl/Card/BuffChampionAbilityFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericControl Buff Champion Ability Focus"
+    "name": "GenericControl Buff Champion Ability Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericControl/Card/BuffChampionPowerFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericControl Buff Champion Power Focus"
+    "name": "GenericControl Buff Champion Power Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericControl/Card/PowerUpCardFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericControl Power Up Card Focus"
+    "name": "GenericControl Power Up Card Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericControl/Card/UpgradeCardFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericControl Upgrade Card Focus"
+    "name": "GenericControl Upgrade Card Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericTank/Card/BuffAbilityFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericTank Buff Ability Focus"
+    "name": "GenericTank Buff Ability Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericTank/Card/BuffDamageFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericTank Buff Damage Focus"
+    "name": "GenericTank Buff Damage Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericTank/Card/BuffHealthFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericTank Buff Health Focus"
+    "name": "GenericTank Buff Health Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/GenericTank/Card/BuffSpeedFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "GenericTank Buff Speed Focus"
+    "name": "GenericTank Buff Speed Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Imara/Card/HoBSerratedBlades",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Imara Ho BSerrated Blades"
+    "name": "Imara Ho BSerrated Blades",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaBuffAbsorb",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Buff Absorb"
+    "name": "Nautica Buff Absorb",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaBuffPredatorOfTheSea",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Buff Predator Of The Sea"
+    "name": "Nautica Buff Predator Of The Sea",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaCycloneStaff",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Cyclone Staff"
+    "name": "Nautica Cyclone Staff",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaOctopus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Octopus"
+    "name": "Nautica Octopus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpBident",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Pick Up Bident"
+    "name": "Nautica Pick Up Bident",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpTrident",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Pick Up Trident"
+    "name": "Nautica Pick Up Trident",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpUrchinGauntlet",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Pick Up Urchin Gauntlet"
+    "name": "Nautica Pick Up Urchin Gauntlet",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPickUpWaterRing",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Pick Up Water Ring"
+    "name": "Nautica Pick Up Water Ring",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpConchOfFallenHeroes",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Conch Of Fallen Heroes"
+    "name": "Nautica Power Up Conch Of Fallen Heroes",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpDeadlyCurrents",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Deadly Currents"
+    "name": "Nautica Power Up Deadly Currents",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpDropInTheOcean",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Drop In The Ocean"
+    "name": "Nautica Power Up Drop In The Ocean",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpLeviathan",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Leviathan"
+    "name": "Nautica Power Up Leviathan",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpManifestsFury",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Manifests Fury"
+    "name": "Nautica Power Up Manifests Fury",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpManifestsGift",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Manifests Gift"
+    "name": "Nautica Power Up Manifests Gift",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpOceansBoon",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Oceans Boon"
+    "name": "Nautica Power Up Oceans Boon",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpPoisonedWaters",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Poisoned Waters"
+    "name": "Nautica Power Up Poisoned Waters",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpSchoolingPiranhas",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Schooling Piranhas"
+    "name": "Nautica Power Up Schooling Piranhas",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpSeasBounty",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Seas Bounty"
+    "name": "Nautica Power Up Seas Bounty",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpSpinesOfTheDeep",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Spines Of The Deep"
+    "name": "Nautica Power Up Spines Of The Deep",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpWaterWorks",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Water Works"
+    "name": "Nautica Power Up Water Works",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaPowerUpWhaleOfATime",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Power Up Whale Of ATime"
+    "name": "Nautica Power Up Whale Of ATime",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaSeaStar",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Sea Star"
+    "name": "Nautica Sea Star",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaTidesReturn",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Tides Return"
+    "name": "Nautica Tides Return",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Nautica/Card/NauticaWaveBracer",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Nautica Wave Bracer"
+    "name": "Nautica Wave Bracer",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/BuffSniperProtection",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Buff Sniper Protection"
+    "name": "Niia Buff Sniper Protection",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffBroadheadArrows",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Broadhead Arrows"
+    "name": "Niia Gp Buff Broadhead Arrows",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffCriticalFinesse",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Critical Finesse"
+    "name": "Niia Gp Buff Critical Finesse",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffCriticalSuccess",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Critical Success"
+    "name": "Niia Gp Buff Critical Success",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffDashStrike",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Dash Strike"
+    "name": "Niia Gp Buff Dash Strike",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffDash1m",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Dash1m"
+    "name": "Niia Gp Buff Dash1m",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffDash30m",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Dash30m"
+    "name": "Niia Gp Buff Dash30m",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffHauntDuration",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Haunt Duration"
+    "name": "Niia Gp Buff Haunt Duration",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffQuickPull",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Quick Pull"
+    "name": "Niia Gp Buff Quick Pull",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffSniperFocus",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Sniper Focus"
+    "name": "Niia Gp Buff Sniper Focus",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffSwiftDash",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Swift Dash"
+    "name": "Niia Gp Buff Swift Dash",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffTrapRange",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Trap Range"
+    "name": "Niia Gp Buff Trap Range",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffTrapShot",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Trap Shot"
+    "name": "Niia Gp Buff Trap Shot",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffVengefulResurgence",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Vengeful Resurgence"
+    "name": "Niia Gp Buff Vengeful Resurgence",
+    "rarity": "LegendaryRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffVenomousBite",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Venomous Bite"
+    "name": "Niia Gp Buff Venomous Bite",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpBuffVexingHaunt",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Buff Vexing Haunt"
+    "name": "Niia Gp Buff Vexing Haunt",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpPickUpFireTrap",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Pick Up Fire Trap"
+    "name": "Niia Gp Pick Up Fire Trap",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpPickUpSpecter",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Pick Up Specter"
+    "name": "Niia Gp Pick Up Specter",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpPickUpSpecterAlt",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Pick Up Specter Alt"
+    "name": "Niia Gp Pick Up Specter Alt",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpPickUpSpecterUpgrade",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Pick Up Specter Upgrade"
+    "name": "Niia Gp Pick Up Specter Upgrade",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpPickUpWindSpiritTrap",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Pick Up Wind Spirit Trap"
+    "name": "Niia Gp Pick Up Wind Spirit Trap",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonBoost",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Power Up Poison Boost"
+    "name": "Niia Gp Power Up Poison Boost",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/GpPowerUpPoisonMelee",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Gp Power Up Poison Melee"
+    "name": "Niia Gp Power Up Poison Melee",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/NiiaPlacementGroundingTotem",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Placement Grounding Totem"
+    "name": "Niia Placement Grounding Totem",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Niia/Card/PowerUpAdditionalTrap",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Niia Power Up Additional Trap"
+    "name": "Niia Power Up Additional Trap",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/BallisticUpgrade",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Ballistic Upgrade"
+    "name": "Ray Ballistic Upgrade",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/BuffEmergencyRepair",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Buff Emergency Repair"
+    "name": "Ray Buff Emergency Repair",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/BuffMaintenanceMicroBots",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Buff Maintenance Micro Bots"
+    "name": "Ray Buff Maintenance Micro Bots",
+    "rarity": "LegendaryRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyBuffJetBoost",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Buff Jet Boost"
+    "name": "Ray Colony Buff Jet Boost",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunAlt",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Pick Up Ray Gun Alt"
+    "name": "Ray Colony Pick Up Ray Gun Alt",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunBase",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Pick Up Ray Gun Base"
+    "name": "Ray Colony Pick Up Ray Gun Base",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunFastOverheat",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Pick Up Ray Gun Fast Overheat"
+    "name": "Ray Colony Pick Up Ray Gun Fast Overheat",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunSlowFire",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Pick Up Ray Gun Slow Fire"
+    "name": "Ray Colony Pick Up Ray Gun Slow Fire",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyPickUpRayGunUpgrade",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Pick Up Ray Gun Upgrade"
+    "name": "Ray Colony Pick Up Ray Gun Upgrade",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyPlacementAmmoStation",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Placement Ammo Station"
+    "name": "Ray Colony Placement Ammo Station",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyPlacementHealTurret",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Placement Heal Turret"
+    "name": "Ray Colony Placement Heal Turret",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/ColonyTurret",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Colony Turret"
+    "name": "Ray Colony Turret",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/HealChain",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Heal Chain"
+    "name": "Ray Heal Chain",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/RayHealStation",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Heal Station"
+    "name": "Ray Heal Station",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/OverheatCooldown",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Overheat Cooldown"
+    "name": "Ray Overheat Cooldown",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/PlasmaTorch",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Plasma Torch"
+    "name": "Ray Plasma Torch",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/RayProtoTurret",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Proto Turret"
+    "name": "Ray Proto Turret",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/RepairEfficiency",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray Repair Efficiency"
+    "name": "Ray Repair Efficiency",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Ray/Card/UFOTurret",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Ray UFOTurret"
+    "name": "Ray UFOTurret",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffBattleScarred",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff Battle Scarred"
+    "name": "Revenant Deso Buff Battle Scarred",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffBetterBag",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff Better Bag"
+    "name": "Revenant Deso Buff Better Bag",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffDoubleBag",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff Double Bag"
+    "name": "Revenant Deso Buff Double Bag",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffHighPowerDentistRounds",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff High Power Dentist Rounds"
+    "name": "Revenant Deso Buff High Power Dentist Rounds",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffLightningStrike",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff Lightning Strike"
+    "name": "Revenant Deso Buff Lightning Strike",
+    "rarity": "LegendaryRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffMeleeBoost",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff Melee Boost"
+    "name": "Revenant Deso Buff Melee Boost",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffSerratedAmmo",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff Serrated Ammo"
+    "name": "Revenant Deso Buff Serrated Ammo",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoBuffShotgunRange",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Buff Shotgun Range"
+    "name": "Revenant Deso Buff Shotgun Range",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpDefiler",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Pick Up Defiler"
+    "name": "Revenant Deso Pick Up Defiler",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerAlt",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Pick Up Defiler Alt"
+    "name": "Revenant Deso Pick Up Defiler Alt",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpDefilerUpgrade",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Pick Up Defiler Upgrade"
+    "name": "Revenant Deso Pick Up Defiler Upgrade",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpHighNoon",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Pick Up High Noon"
+    "name": "Revenant Deso Pick Up High Noon",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningGun",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Pick Up Lightning Gun"
+    "name": "Revenant Deso Pick Up Lightning Gun",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpLightningHand",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Pick Up Lightning Hand"
+    "name": "Revenant Deso Pick Up Lightning Hand",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPickUpRiptide",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Pick Up Riptide"
+    "name": "Revenant Deso Pick Up Riptide",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpChargedHatchet",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Power Up Charged Hatchet"
+    "name": "Revenant Deso Power Up Charged Hatchet",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpInstantBag",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Power Up Instant Bag"
+    "name": "Revenant Deso Power Up Instant Bag",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpMeleeProtection",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Power Up Melee Protection"
+    "name": "Revenant Deso Power Up Melee Protection",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpShockSkin",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Power Up Shock Skin"
+    "name": "Revenant Deso Power Up Shock Skin",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Card/DesoPowerUpSiphonBoost",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Power Up Siphon Boost"
+    "name": "Revenant Deso Power Up Siphon Boost",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Revenant/Ultimate/DesoUltimateWrackAndRuin",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Revenant Deso Ultimate Wrack And Ruin"
+    "name": "Revenant Deso Ultimate Wrack And Ruin",
+    "rarity": "LegendaryRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/BuffBottomlessClip",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Buff Bottomless Clip"
+    "name": "Winter Buff Bottomless Clip",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryBuffCoolingWinds",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Buff Cooling Winds"
+    "name": "Winter Cary Buff Cooling Winds",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryBuffCryoShots",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Buff Cryo Shots"
+    "name": "Winter Cary Buff Cryo Shots",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryBuffDeathShots",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Buff Death Shots"
+    "name": "Winter Cary Buff Death Shots",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryBuffIceStrike",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Buff Ice Strike"
+    "name": "Winter Cary Buff Ice Strike",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryBuffSlider",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Buff Slider"
+    "name": "Winter Cary Buff Slider",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryHealthSerumCommon",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Health Serum Common"
+    "name": "Winter Cary Health Serum Common",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpCryoGun",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Cryo Gun"
+    "name": "Winter Cary Pick Up Cryo Gun",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpHeater",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Heater"
+    "name": "Winter Cary Pick Up Heater",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpMariditeMortar",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Maridite Mortar"
+    "name": "Winter Cary Pick Up Maridite Mortar",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpSiegeRail",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Siege Rail"
+    "name": "Winter Cary Pick Up Siege Rail",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphon",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Typhon"
+    "name": "Winter Cary Pick Up Typhon",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonAlt",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Typhon Alt"
+    "name": "Winter Cary Pick Up Typhon Alt",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonBurstFire",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Typhon Burst Fire"
+    "name": "Winter Cary Pick Up Typhon Burst Fire",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonMarksman",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Typhon Marksman"
+    "name": "Winter Cary Pick Up Typhon Marksman",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPickUpTyphonUpgrade",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Pick Up Typhon Upgrade"
+    "name": "Winter Cary Pick Up Typhon Upgrade",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpBombRun",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Power Up Bomb Run"
+    "name": "Winter Cary Power Up Bomb Run",
+    "rarity": "LegendaryRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpFrostBite",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Power Up Frost Bite"
+    "name": "Winter Cary Power Up Frost Bite",
+    "rarity": "UncommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpIcedAmmo",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Power Up Iced Ammo"
+    "name": "Winter Cary Power Up Iced Ammo",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpPenOathkeeper",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Power Up Pen Oathkeeper"
+    "name": "Winter Cary Power Up Pen Oathkeeper",
+    "rarity": "RareRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/CaryPowerUpPrecisionStrike",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Power Up Precision Strike"
+    "name": "Winter Cary Power Up Precision Strike",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Ultimate/CaryUltimateWrathOfGod",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Cary Ultimate Wrath Of God"
+    "name": "Winter Cary Ultimate Wrath Of God",
+    "rarity": "LegendaryRarity"
   },
   {
     "resource": "/Keystone/CardSet/Winter/Card/FastActingCaryHealthSerum",
     "concreteType": "/Keystone/Game/KeystoneCard",
     "category": "Cards",
-    "name": "Winter Fast Acting Cary Health Serum"
+    "name": "Winter Fast Acting Cary Health Serum",
+    "rarity": "CommonRarity"
   },
   {
     "resource": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",

@@ -4,7 +4,9 @@ import { Account } from "../../models/loginModel.ts";
 import { getAccountForRequest } from "../../services/loginService.ts";
 import { getInventory, resetInventory } from "../../services/inventoryService.ts";
 import { asList, flatten, getParams, isObjectId, ok, toProfileJson } from "../../services/keystoneService.ts";
-import { advanceProgression, consumeNotification } from "../../services/storeService.ts";
+import { activeBoostsJson, advanceProgression, consumeNotification } from "../../services/storeService.ts";
+import { Game } from "../../models/gameModel.ts";
+import { toHistoryJson } from "./gameController.ts";
 import { logger } from "../../utils/logger.ts";
 
 interface INewsItem {
@@ -49,8 +51,14 @@ export const resetAccountController: RequestHandler = async (req, res) => {
 };
 
 export const getGameHistoryController: RequestHandler = async (req, res) => {
-    await getAccountForRequest(req);
-    ok(res, { gameHistory: [] });
+    const account = await getAccountForRequest(req);
+    const gameId = String(req.query.gameId ?? "");
+    const limit = Math.min(1000, Math.max(1, Math.floor(Number(req.query.limit ?? 1000)) || 1000));
+    const filter = isObjectId(gameId)
+        ? { accountId: account._id, _id: gameId }
+        : { accountId: account._id, finished: { $exists: true } };
+    const games = await Game.find(filter).sort({ finished: -1 }).limit(limit);
+    ok(res, { gameHistory: games.map(g => toHistoryJson(g, account._id.toString())) });
 };
 
 export const getNotificationsController: RequestHandler = async (req, res) => {
@@ -71,7 +79,7 @@ export const getNotificationsController: RequestHandler = async (req, res) => {
         })),
         toasts: [],
         MinimumBuildId: 0,
-        activeBoosts: []
+        activeBoosts: activeBoostsJson(inventory)
     });
 };
 

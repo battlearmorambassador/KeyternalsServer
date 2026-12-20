@@ -11,7 +11,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 1,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/Boosters/KSCola100x10XpBooster": {
       "name": "KSCola100x10XpBooster",
@@ -24,7 +31,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 10,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/Boosters/NatchOs100x10XpBooster": {
       "name": "NatchOs100x10XpBooster",
@@ -37,7 +51,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 10,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/CardPacks/BristleCardPack": {
       "name": "BristleCardPack",
@@ -106407,7 +106428,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 5,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/LoginRewards/NatchOs100x7XpBooster": {
       "name": "NatchOs100x7XpBooster",
@@ -106420,7 +106448,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 7,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/LoginRewards/PuffOs100x5XpBooster": {
       "name": "PuffOs100x5XpBooster",
@@ -106433,7 +106468,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 5,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/LoginRewards/PuffOs100x7XpBooster": {
       "name": "PuffOs100x7XpBooster",
@@ -106446,7 +106488,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 7,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/LoginRewards/RidgeOs100x5XpBooster": {
       "name": "RidgeOs100x5XpBooster",
@@ -106459,7 +106508,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 5,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/LoginRewards/RidgeOs100x7XpBooster": {
       "name": "RidgeOs100x7XpBooster",
@@ -106472,7 +106528,14 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "boost": {
+        "name": "",
+        "cardSet": "",
+        "matches": 7,
+        "percent": 100,
+        "xpPerMatch": 0
+      }
     },
     "/Keystone/Skus/Portraits/PortraitAlpha": {
       "name": "PortraitAlpha",

@@ -1,10 +1,10 @@
 import fs from "node:fs";
 import type { Request, RequestHandler } from "express";
-import { Game } from "../../models/gameModel.ts";
+import { Game, type IDatabaseGame } from "../../models/gameModel.ts";
 import { getAccountForRequest } from "../../services/loginService.ts";
 import { getInventory } from "../../services/inventoryService.ts";
-import { isObjectId, ok } from "../../services/keystoneService.ts";
-import { advanceProgression } from "../../services/storeService.ts";
+import { flatten, isObjectId, ok } from "../../services/keystoneService.ts";
+import { advanceProgression, applyBoosts } from "../../services/storeService.ts";
 import { logger } from "../../utils/logger.ts";
 
 interface IGameEvent {
@@ -67,6 +67,41 @@ const computeXp = (body: unknown, accountId: string, gameResult: number): { xp: 
     return { xp: fallback.reduce((sum, m) => sum + (gameEvents[m.resource]?.xp ?? 0), 0), medals: fallback };
 };
 
+const parseJson = (text: string): unknown => {
+    try {
+        return JSON.parse(text) as unknown;
+    } catch {
+        return undefined;
+    }
+};
+
+const scoreboardPlayer = (stats: unknown, accountId: string): unknown => {
+    const players = field(field(stats, "ScoreboardStats"), "players");
+    return Array.isArray(players) ? players.find(p => String(field(p, "accountId")) == accountId) : undefined;
+};
+
+// one entry of keystoneGetGameHistory, read for the profile stats and the end of match screen
+export const toHistoryJson = (game: IDatabaseGame, accountId: string): Record<string, unknown> => {
+    const player = scoreboardPlayer(parseJson(game.stats), accountId);
+    return flatten("args", {
+        accountId,
+        gameId: game._id.toString(),
+        character: String(field(player, "character") ?? ""),
+        kills: Number(field(player, "kills") ?? 0),
+        deaths: Number(field(player, "deaths") ?? 0),
+        assists: 0,
+        time: game.matchDuration,
+        weaponUpgrades: [],
+        team: Number(field(player, "team") ?? 0),
+        result: game.gameResult,
+        map: game.map,
+        gameMode: game.gameMode,
+        characters: [],
+        medals: parseJson(game.medals) ?? [],
+        boosterBonuses: parseJson(game.boosterBonuses) ?? []
+    });
+};
+
 const findGame = async (gameId: string, accountId: string) =>
     isObjectId(gameId) ? Game.findOne({ _id: gameId, accountId }) : null;
 
@@ -108,22 +143,26 @@ export const notifyResultController: RequestHandler = async (req, res) => {
     } // Prevents XP from being added twice for the same match.
     const gameLog = field(body, "GameLog");
     logger.debug("match report:", Array.isArray(gameLog) ? { ...(body as object), GameLog: `${gameLog.length} entries` } : body);
-    const { xp, medals } = computeXp(body, accountId, gameResult);
+    const { xp: matchXp, medals } = computeXp(body, accountId, gameResult);
+    const inventory = await getInventory(accountId);
+    const bonuses = applyBoosts(inventory, matchXp);
+    const xp = matchXp + bonuses.reduce((sum, b) => sum + b.count, 0);
     game.finished = new Date();
     game.gameResult = gameResult;
     game.matchDuration = matchDuration;
     game.map = String(field(body, "map") ?? "");
     game.gameMode = String(field(body, "gameMode") ?? "");
     game.xp = xp;
+    game.medals = JSON.stringify(medals);
+    game.boosterBonuses = JSON.stringify(bonuses);
     game.stats = body === undefined ? "" : JSON.stringify(body);
     await game.save();
 
-    const inventory = await getInventory(accountId);
     inventory.playerXP += xp;
     const reached = advanceProgression(inventory);
     await inventory.save();
     logger.info(
-        `${account.DisplayName} finished game ${gameId} (result ${gameResult}, ${matchDuration}s, ${game.map}): +${xp} XP from ${medals.map(m => `${m.resource.split("/").pop()}x${m.count}`).join(", ")}, now ${inventory.playerXP} XP${reached ? `, reached ${reached} board space(s)` : ""}`
+        `${account.DisplayName} finished game ${gameId} (result ${gameResult}, ${matchDuration}s, ${game.map}): +${xp} XP from ${medals.map(m => `${m.resource.split("/").pop()}x${m.count}`).join(", ")}${bonuses.length ? ` (${bonuses.length} boost(s))` : ""}, now ${inventory.playerXP} XP${reached ? `, reached ${reached} board space(s)` : ""}`
     );
     ok(res);
 };

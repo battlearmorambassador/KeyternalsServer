@@ -40,7 +40,10 @@ export const resetInventory = async (inventory: TInventoryDocument): Promise<voi
         DeckOrder: [],
         Notifications: [],
         ProgressionNode: 0,
-        ProgressionLog: []
+        ProgressionLog: [],
+        ActiveBoosts: [],
+        LoginRewardDay: "",
+        LoginRewardIndex: 0
     });
     await inventory.save();
 };
