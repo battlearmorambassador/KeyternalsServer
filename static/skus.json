@@ -2,6 +2,7 @@
   "skus": {
     "/Keystone/Skus/Boosters/KSCherry100x1XpBooster": {
       "name": "KSCherry100x1XpBooster",
+      "marketName": "/Keystone/Language/Progression/Cherry100Xfor1Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -22,6 +23,7 @@
     },
     "/Keystone/Skus/Boosters/KSCola100x10XpBooster": {
       "name": "KSCola100x10XpBooster",
+      "marketName": "/Keystone/Language/Progression/Cola100Xfor10Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -42,6 +44,7 @@
     },
     "/Keystone/Skus/Boosters/NatchOs100x10XpBooster": {
       "name": "NatchOs100x10XpBooster",
+      "marketName": "/Keystone/Language/Progression/NatchOs100Xfor10Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -62,6 +65,7 @@
     },
     "/Keystone/Skus/CardPacks/BristleCardPack": {
       "name": "BristleCardPack",
+      "marketName": "/Keystone/Language/Progression/BristleCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -466,6 +470,7 @@
     },
     "/Keystone/Skus/CardPacks/BristleLCardPack": {
       "name": "BristleLCardPack",
+      "marketName": "/Keystone/Language/Progression/LegendaryBristleCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -870,6 +875,7 @@
     },
     "/Keystone/Skus/CardPacks/CardPackPlaytest": {
       "name": "CardPackPlaytest",
+      "marketName": "Playtest Card Pack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104384,6 +104390,7 @@
     },
     "/Keystone/Skus/CardPacks/Market15CardPack": {
       "name": "Market15CardPack",
+      "marketName": "/Keystone/Language/Market/Market15CardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104413,6 +104420,7 @@
     },
     "/Keystone/Skus/CardPacks/Market1CardPack": {
       "name": "Market1CardPack",
+      "marketName": "/Keystone/Language/Market/MarketCardPack5CPlus",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104428,6 +104436,7 @@
     },
     "/Keystone/Skus/CardPacks/Market2CardPack": {
       "name": "Market2CardPack",
+      "marketName": "/Keystone/Language/Market/Market2CardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104444,6 +104453,7 @@
     },
     "/Keystone/Skus/CardPacks/Market40CardPack": {
       "name": "Market40CardPack",
+      "marketName": "/Keystone/Language/Market/Market40CardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104498,6 +104508,7 @@
     },
     "/Keystone/Skus/CardPacks/Market60CardPack": {
       "name": "Market60CardPack",
+      "marketName": "/Keystone/Language/Market/Market60CardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104572,6 +104583,7 @@
     },
     "/Keystone/Skus/CardPacks/Market7CardPack": {
       "name": "Market7CardPack",
+      "marketName": "/Keystone/Language/Market/Market7CardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104593,6 +104605,7 @@
     },
     "/Keystone/Skus/CardPacks/NauticaCardPack": {
       "name": "NauticaCardPack",
+      "marketName": "/Keystone/Language/Progression/NauticaCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -104877,6 +104890,7 @@
     },
     "/Keystone/Skus/CardPacks/NauticaLCardPack": {
       "name": "NauticaLCardPack",
+      "marketName": "/Keystone/Language/Progression/NauticaLCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105161,6 +105175,7 @@
     },
     "/Keystone/Skus/CardPacks/RevenantTestPack": {
       "name": "RevenantTestPack",
+      "marketName": "Revenant Test pack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105389,6 +105404,7 @@
     },
     "/Keystone/Skus/Champions/StarterPackBristle": {
       "name": "StarterPackBristle",
+      "marketName": "/Keystone/Language/Progression/BristleStarter",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105407,6 +105423,7 @@
     },
     "/Keystone/Skus/Champions/StarterPackNautica": {
       "name": "StarterPackNautica",
+      "marketName": "/Keystone/Language/Progression/NauticaStarter",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105425,6 +105442,7 @@
     },
     "/Keystone/Skus/Champions/StarterPackNiia": {
       "name": "StarterPackNiia",
+      "marketName": "/Keystone/Language/Progression/NewAccountNodeOne",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105443,6 +105461,7 @@
     },
     "/Keystone/Skus/Champions/StarterPackRay": {
       "name": "StarterPackRay",
+      "marketName": "/Keystone/Language/Progression/RayStarterPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105461,6 +105480,7 @@
     },
     "/Keystone/Skus/Champions/StarterPackRevenant": {
       "name": "StarterPackRevenant",
+      "marketName": "/Keystone/Language/Progression/RevenantStarterPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105479,6 +105499,7 @@
     },
     "/Keystone/Skus/Champions/StarterPackWinter": {
       "name": "StarterPackWinter",
+      "marketName": "/Keystone/Language/Progression/WinterStarterPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105497,6 +105518,7 @@
     },
     "/Keystone/Skus/Cosmetics/Generic/FragmentCharm": {
       "name": "FragmentCharm",
+      "marketName": "/Keystone/Language/Market/FragmentCharm",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105515,6 +105537,7 @@
     },
     "/Keystone/Skus/Cosmetics/Generic/KeystoneApexCharm": {
       "name": "KeystoneApexCharm",
+      "marketName": "/Keystone/Language/Market/KeystoneCharm",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105533,6 +105556,7 @@
     },
     "/Keystone/Skus/Cosmetics/Nautica/TridentDevil": {
       "name": "TridentDevil",
+      "marketName": "/Keystone/Language/Market/NauticaTridentDevilSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105551,6 +105575,7 @@
     },
     "/Keystone/Skus/Cosmetics/Nautica/TridentRiptide": {
       "name": "TridentRiptide",
+      "marketName": "/Keystone/Language/Market/NauticaTridentRiptideSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105569,6 +105594,7 @@
     },
     "/Keystone/Skus/Cosmetics/Niia/DemonBowArcticFeather": {
       "name": "DemonBowArcticFeather",
+      "marketName": "/Keystone/Language/Market/DemonBowArcticFeatherSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105587,6 +105613,7 @@
     },
     "/Keystone/Skus/Cosmetics/Niia/DemonBowWoodland": {
       "name": "DemonBowWoodland",
+      "marketName": "/Keystone/Language/Market/DemonBowWoodlandSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105605,6 +105632,7 @@
     },
     "/Keystone/Skus/Cosmetics/Ray/RayGunAlphaSkin": {
       "name": "RayGunAlphaSkin",
+      "marketName": "/Keystone/Language/Market/RayGunAlphaSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105627,6 +105655,7 @@
     },
     "/Keystone/Skus/Cosmetics/Ray/RayGunMint": {
       "name": "RayGunMint",
+      "marketName": "/Keystone/Language/Market/RayGunPeppermintSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105645,6 +105674,7 @@
     },
     "/Keystone/Skus/Cosmetics/Ray/RayGunSoda": {
       "name": "RayGunSoda",
+      "marketName": "/Keystone/Language/Market/RayGunSodaSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105663,6 +105693,7 @@
     },
     "/Keystone/Skus/Cosmetics/Ray/RayUFOCharm": {
       "name": "RayUFOCharm",
+      "marketName": "/Keystone/Language/Market/RayUFOCharm",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105681,6 +105712,7 @@
     },
     "/Keystone/Skus/Cosmetics/Revenant/DreadBulbCharm": {
       "name": "DreadBulbCharm",
+      "marketName": "/Keystone/Language/Market/DreadBulbCharm",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105699,6 +105731,7 @@
     },
     "/Keystone/Skus/Cosmetics/Revenant/SplitterCarnival": {
       "name": "SplitterCarnival",
+      "marketName": "/Keystone/Language/Market/SplitterCarnivalSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105717,6 +105750,7 @@
     },
     "/Keystone/Skus/Cosmetics/Revenant/SplitterGolden": {
       "name": "SplitterGolden",
+      "marketName": "/Keystone/Language/Market/SplitterGoldenSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105735,6 +105769,7 @@
     },
     "/Keystone/Skus/Cosmetics/Winter/OathkeeperJungle": {
       "name": "OathkeeperJungle",
+      "marketName": "/Keystone/Language/Market/OathkeeperJungleSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105753,6 +105788,7 @@
     },
     "/Keystone/Skus/Cosmetics/Winter/OathkeeperTiger": {
       "name": "OathkeeperTiger",
+      "marketName": "/Keystone/Language/Market/OathkeeperTigerSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105771,6 +105807,7 @@
     },
     "/Keystone/Skus/Cosmetics/Winter/TyphonAltStormTrooper": {
       "name": "TyphonAltStormTrooper",
+      "marketName": "/Keystone/Language/Market/TyphonAltStormSkin",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105789,6 +105826,7 @@
     },
     "/Keystone/Skus/Cosmetics/Winter/WinterChestCharm": {
       "name": "WinterChestCharm",
+      "marketName": "/Keystone/Language/Market/WinterChestCharm",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105807,6 +105845,7 @@
     },
     "/Keystone/Skus/Currency/CurrencyPackA": {
       "name": "CurrencyPackA",
+      "marketName": "/Keystone/Language/Market/CurrencyPackOne",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105820,6 +105859,7 @@
     },
     "/Keystone/Skus/Currency/CurrencyPackB": {
       "name": "CurrencyPackB",
+      "marketName": "/Keystone/Language/Market/CurrencyPackTwo",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105833,6 +105873,7 @@
     },
     "/Keystone/Skus/Currency/CurrencyPackC": {
       "name": "CurrencyPackC",
+      "marketName": "/Keystone/Language/Market/CurrencyPackThree",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105846,6 +105887,7 @@
     },
     "/Keystone/Skus/Currency/CurrencyPackD": {
       "name": "CurrencyPackD",
+      "marketName": "/Keystone/Language/Market/CurrencyPackFour",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105859,6 +105901,7 @@
     },
     "/Keystone/Skus/Currency/CurrencyPackE": {
       "name": "CurrencyPackE",
+      "marketName": "/Keystone/Language/Market/CurrencyPackFive",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105872,6 +105915,7 @@
     },
     "/Keystone/Skus/Currency/CurrencyPackF": {
       "name": "CurrencyPackF",
+      "marketName": "/Keystone/Language/Market/CurrencyPackSix",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105885,6 +105929,7 @@
     },
     "/Keystone/Skus/Decks/DeckNiiaBasic": {
       "name": "DeckNiiaBasic",
+      "marketName": "/Keystone/Language/DeckInfo/DECK_NIIA_STARTER_NAME",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105900,6 +105945,7 @@
     },
     "/Keystone/Skus/Decks/DeckRayBasic": {
       "name": "DeckRayBasic",
+      "marketName": "/Keystone/Language/DeckInfo/DECK_RAY_STARTER_NAME",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105915,6 +105961,7 @@
     },
     "/Keystone/Skus/Decks/DeckWinterBasic": {
       "name": "DeckWinterBasic",
+      "marketName": "/Keystone/Language/DeckInfo/DECK_WINTER_STARTER_NAME",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105930,6 +105977,7 @@
     },
     "/Keystone/Skus/DoublePreviousGameXP": {
       "name": "DoublePreviousGameXP",
+      "marketName": "/Keystone/Language/Market/MarketDoublePreviousGameXP",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105943,6 +105991,7 @@
     },
     "/Keystone/Skus/Founders/FoundersA": {
       "name": "FoundersA",
+      "marketName": "Traveler",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105956,6 +106005,7 @@
     },
     "/Keystone/Skus/Founders/FoundersAItems": {
       "name": "FoundersAItems",
+      "marketName": "Traveler",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105969,6 +106019,7 @@
     },
     "/Keystone/Skus/Founders/FoundersAToB": {
       "name": "FoundersAToB",
+      "marketName": "Seeker Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -105991,6 +106042,7 @@
     },
     "/Keystone/Skus/Founders/FoundersAToC": {
       "name": "FoundersAToC",
+      "marketName": "Adventurer Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106002,14 +106054,12 @@
         {
           "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/PrototypeRayAvatar.png",
           "concreteType": "/Keystone/Game/KeystonePortrait"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
         }
       ],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersCItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106017,6 +106067,7 @@
     },
     "/Keystone/Skus/Founders/FoundersAToD": {
       "name": "FoundersAToD",
+      "marketName": "Legend Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106028,18 +106079,13 @@
         {
           "resource": "/Keystone/Menus/Graphics/Icons/AvatarImages/PrototypeRayAvatar.png",
           "concreteType": "/Keystone/Game/KeystonePortrait"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
         }
       ],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersCItems",
+        "/Keystone/Skus/Founders/FoundersDItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106047,18 +106093,11 @@
     },
     "/Keystone/Skus/Founders/FoundersAToE": {
       "name": "FoundersAToE",
+      "marketName": "Immortal Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
       "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
         {
           "resource": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
           "concreteType": "/Keystone/Game/KeystoneCharacter"
@@ -106069,7 +106108,10 @@
         }
       ],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersDItems",
+        "/Keystone/Skus/Founders/FoundersCItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106077,6 +106119,7 @@
     },
     "/Keystone/Skus/Founders/FoundersB": {
       "name": "FoundersB",
+      "marketName": "Seeker",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106099,6 +106142,7 @@
     },
     "/Keystone/Skus/Founders/FoundersBItems": {
       "name": "FoundersBItems",
+      "marketName": "Traveler",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106121,17 +106165,15 @@
     },
     "/Keystone/Skus/Founders/FoundersBToC": {
       "name": "FoundersBToC",
+      "marketName": "Adventurer Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
-      "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        }
-      ],
+      "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersCItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106139,21 +106181,16 @@
     },
     "/Keystone/Skus/Founders/FoundersBToD": {
       "name": "FoundersBToD",
+      "marketName": "Legend Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
-      "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        }
-      ],
+      "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersCItems",
+        "/Keystone/Skus/Founders/FoundersDItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106161,21 +106198,16 @@
     },
     "/Keystone/Skus/Founders/FoundersBToE": {
       "name": "FoundersBToE",
+      "marketName": "Immortal Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
-      "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        }
-      ],
+      "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersCItems",
+        "/Keystone/Skus/Founders/FoundersDItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106183,14 +106215,11 @@
     },
     "/Keystone/Skus/Founders/FoundersC": {
       "name": "FoundersC",
+      "marketName": "Adventurer",
       "unique": false,
       "choice": 0,
       "choices": [],
       "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
         {
           "resource": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
           "concreteType": "/Keystone/Game/KeystoneCharacter"
@@ -106201,7 +106230,9 @@
         }
       ],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersCItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106209,6 +106240,7 @@
     },
     "/Keystone/Skus/Founders/FoundersCItems": {
       "name": "FoundersCItems",
+      "marketName": "Traveler",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106223,21 +106255,24 @@
       "random": [],
       "gameCredits": 12127,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/Founders/FoundersCToD": {
       "name": "FoundersCToD",
+      "marketName": "Legend Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
-      "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        }
-      ],
+      "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersDItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106245,17 +106280,15 @@
     },
     "/Keystone/Skus/Founders/FoundersCToE": {
       "name": "FoundersCToE",
+      "marketName": "Immortal Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
-      "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        }
-      ],
+      "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersDItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106263,18 +106296,11 @@
     },
     "/Keystone/Skus/Founders/FoundersD": {
       "name": "FoundersD",
+      "marketName": "Legend",
       "unique": false,
       "choice": 0,
       "choices": [],
       "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
         {
           "resource": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
           "concreteType": "/Keystone/Game/KeystoneCharacter"
@@ -106285,7 +106311,10 @@
         }
       ],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersDItems",
+        "/Keystone/Skus/Founders/FoundersCItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106293,6 +106322,7 @@
     },
     "/Keystone/Skus/Founders/FoundersDItems": {
       "name": "FoundersDItems",
+      "marketName": "Traveler",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106307,10 +106337,16 @@
       "random": [],
       "gameCredits": 40424,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/Founders/FoundersDToE": {
       "name": "FoundersDToE",
+      "marketName": "Immortal Upgrade",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106324,18 +106360,11 @@
     },
     "/Keystone/Skus/Founders/FoundersE": {
       "name": "FoundersE",
+      "marketName": "Immortal",
       "unique": false,
       "choice": 0,
       "choices": [],
       "items": [
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayUFOPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
-        {
-          "resource": "/Keystone/CardSet/Ray/Weapon/RayTurret/Cosmetic/RayTurretPrototypeUpgrade",
-          "concreteType": "/Keystone/Game/KeystoneWeaponUpgrade"
-        },
         {
           "resource": "/Keystone/CardSet/Ray/Character/RayProtoTurret",
           "concreteType": "/Keystone/Game/KeystoneCharacter"
@@ -106346,7 +106375,10 @@
         }
       ],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/Founders/FoundersDItems",
+        "/Keystone/Skus/Founders/FoundersCItems"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -106354,6 +106386,7 @@
     },
     "/Keystone/Skus/Founders/FoundersEItems": {
       "name": "FoundersEItems",
+      "marketName": "Traveler",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106367,6 +106400,7 @@
     },
     "/Keystone/Skus/KeystoneCardPack": {
       "name": "KeystoneCardPack",
+      "marketName": "",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106380,6 +106414,7 @@
     },
     "/Keystone/Skus/KeystoneChampionPack": {
       "name": "KeystoneChampionPack",
+      "marketName": "",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106393,6 +106428,7 @@
     },
     "/Keystone/Skus/KeystoneGamePiece": {
       "name": "KeystoneGamePiece",
+      "marketName": "",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106406,6 +106442,7 @@
     },
     "/Keystone/Skus/LevelUpToken": {
       "name": "LevelUpToken",
+      "marketName": "Level Up Token",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106419,6 +106456,7 @@
     },
     "/Keystone/Skus/LoginRewards/NatchOs100x5XpBooster": {
       "name": "NatchOs100x5XpBooster",
+      "marketName": "/Keystone/Language/Progression/NatchOs50Xfor5Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106439,6 +106477,7 @@
     },
     "/Keystone/Skus/LoginRewards/NatchOs100x7XpBooster": {
       "name": "NatchOs100x7XpBooster",
+      "marketName": "/Keystone/Language/Progression/NatchOs100Xfor7Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106459,6 +106498,7 @@
     },
     "/Keystone/Skus/LoginRewards/PuffOs100x5XpBooster": {
       "name": "PuffOs100x5XpBooster",
+      "marketName": "/Keystone/Language/Progression/PuffOs50Xfor5Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106479,6 +106519,7 @@
     },
     "/Keystone/Skus/LoginRewards/PuffOs100x7XpBooster": {
       "name": "PuffOs100x7XpBooster",
+      "marketName": "/Keystone/Language/Progression/PuffOs100Xfor7Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106499,6 +106540,7 @@
     },
     "/Keystone/Skus/LoginRewards/RidgeOs100x5XpBooster": {
       "name": "RidgeOs100x5XpBooster",
+      "marketName": "/Keystone/Language/Progression/RidgeOs50Xfor5Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106519,6 +106561,7 @@
     },
     "/Keystone/Skus/LoginRewards/RidgeOs100x7XpBooster": {
       "name": "RidgeOs100x7XpBooster",
+      "marketName": "/Keystone/Language/Progression/RidgeOs100Xfor7Matches",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106539,6 +106582,7 @@
     },
     "/Keystone/Skus/Portraits/PortraitAlpha": {
       "name": "PortraitAlpha",
+      "marketName": "Alpha portrait [Dev]",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106557,6 +106601,7 @@
     },
     "/Keystone/Skus/Progression/MarketSkuAdvanceNodeToken": {
       "name": "MarketSkuAdvanceNodeToken",
+      "marketName": "/Keystone/Language/Progression/MarketAdvanceNodeToken_Desc",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106570,6 +106615,7 @@
     },
     "/Keystone/Skus/Progression/TokenSkuAdvanceNodeToken": {
       "name": "TokenSkuAdvanceNodeToken",
+      "marketName": "/Keystone/Language/Progression/ProgressionAdvanceNodeToken",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106583,6 +106629,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/AlphaChampCardPackChoice": {
       "name": "AlphaChampCardPackChoice",
+      "marketName": "/Keystone/Language/Progression/ProgressionThemedPackChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -106602,6 +106649,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/LoginBoosterNode": {
       "name": "LoginBoosterNode",
+      "marketName": "/Keystone/Language/Progression/DailyBoosterUnlock",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -106617,6 +106665,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/NewAccountChoiceNode": {
       "name": "NewAccountChoiceNode",
+      "marketName": "/Keystone/Language/Progression/GenericChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -106635,6 +106684,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/NewAccountNauticaNode": {
       "name": "NewAccountNauticaNode",
+      "marketName": "/Keystone/Language/Progression/GenericChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -106650,6 +106700,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/NewAccountNodeThree": {
       "name": "NewAccountNodeThree",
+      "marketName": "/Keystone/Language/Progression/NewAccountNodeThree",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106670,6 +106721,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/NewAccountRayBristleChoice": {
       "name": "NewAccountRayBristleChoice",
+      "marketName": "/Keystone/Language/Progression/GenericChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -106686,6 +106738,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/NewAccountWinterDreadChoice": {
       "name": "NewAccountWinterDreadChoice",
+      "marketName": "/Keystone/Language/Progression/GenericChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -106702,6 +106755,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionBristleStarter": {
       "name": "ProgressionBristleStarter",
+      "marketName": "/Keystone/Language/Progression/BristleStarter",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106722,6 +106776,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionBristleUberPack": {
       "name": "ProgressionBristleUberPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionBristleUberPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -106840,6 +106895,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionNiiaCardPack": {
       "name": "ProgressionNiiaCardPack",
+      "marketName": "/Keystone/Language/Progression/NiiaCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -107224,6 +107280,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionNiiaLegendaryCardPack": {
       "name": "ProgressionNiiaLegendaryCardPack",
+      "marketName": "/Keystone/Language/Progression/LegendaryNiiaCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -107608,6 +107665,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionNiiaUberPack": {
       "name": "ProgressionNiiaUberPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionNiiaUberPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -107726,6 +107784,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionRayCardPack": {
       "name": "ProgressionRayCardPack",
+      "marketName": "/Keystone/Language/Progression/RayCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108070,6 +108129,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionRayLegendaryCardPack": {
       "name": "ProgressionRayLegendaryCardPack",
+      "marketName": "/Keystone/Language/Progression/LegendaryRayCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108414,6 +108474,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionRayUberPack": {
       "name": "ProgressionRayUberPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionRayUberPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108524,6 +108585,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionRevenantUberPack": {
       "name": "ProgressionRevenantUberPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionRevUberPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108638,6 +108700,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSku1CM1FSHNode": {
       "name": "ProgressionSku1CM1FSHNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionDuoPack_CM_FSH",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108654,6 +108717,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSku1CM1FSHReward": {
       "name": "ProgressionSku1CM1FSHReward",
+      "marketName": "/Keystone/Language/Progression/ProgressionDuoPack_CM_FSH",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108670,6 +108734,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuAdvanceNodeToken": {
       "name": "ProgressionSkuAdvanceNodeToken",
+      "marketName": "/Keystone/Language/Progression/ProgressionAdvanceNodeToken",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108685,6 +108750,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuChoose2CollectionThemedNode": {
       "name": "ProgressionSkuChoose2CollectionThemedNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionCollectionTheme2Choice",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108700,6 +108766,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuChoose2CollectionThemedReward": {
       "name": "ProgressionSkuChoose2CollectionThemedReward",
+      "marketName": "/Keystone/Language/Progression/ProgressionCollectionTheme2Choice",
       "unique": false,
       "choice": 2,
       "choices": [
@@ -108717,6 +108784,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuCreepyMonsterPackNode": {
       "name": "ProgressionSkuCreepyMonsterPackNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionCreepyMonsterCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108732,6 +108800,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuLCardPackChoiceNode": {
       "name": "ProgressionSkuLCardPackChoiceNode",
+      "marketName": "",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -108751,6 +108820,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuLRayNiiaCardPackNode": {
       "name": "ProgressionSkuLRayNiiaCardPackNode",
+      "marketName": "",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -108768,6 +108838,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuLoreNodeOne": {
       "name": "ProgressionSkuLoreNodeOne",
+      "marketName": "/Keystone/Language/Progression/LoreNodeOne",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108781,6 +108852,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditReward": {
       "name": "ProgressionSkuMediumCreditReward",
+      "marketName": "/Keystone/Language/Progression/ProgressionMediumCredit_Desc",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108794,6 +108866,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuMediumCreditRewardNode": {
       "name": "ProgressionSkuMediumCreditRewardNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionMediumCredit_Desc",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108807,6 +108880,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditReward": {
       "name": "ProgressionSkuMinorCreditReward",
+      "marketName": "/Keystone/Language/Progression/ProgressionMinorCredit_Desc",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108820,6 +108894,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuMinorCreditRewardNode": {
       "name": "ProgressionSkuMinorCreditRewardNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionMinorCredit_Desc",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108833,6 +108908,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuStartingChampPackChoiceNode": {
       "name": "ProgressionSkuStartingChampPackChoiceNode",
+      "marketName": "",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -108851,6 +108927,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperHeroPackNode": {
       "name": "ProgressionSkuSuperHeroPackNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionSuperHeroCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108866,6 +108943,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuSuperSciencePackNode": {
       "name": "ProgressionSkuSuperSciencePackNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionSuperScienceCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108881,6 +108959,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedLPackChoiceNode": {
       "name": "ProgressionSkuThemedLPackChoiceNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionThemedLPackChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -108898,6 +108977,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuThemedPackChoiceNode": {
       "name": "ProgressionSkuThemedPackChoiceNode",
+      "marketName": "/Keystone/Language/Progression/ProgressionThemedPackChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -108915,6 +108995,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuTriplePackANode": {
       "name": "ProgressionSkuTriplePackANode",
+      "marketName": "/Keystone/Language/Progression/ProgressionTriplePackA",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108932,6 +109013,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuUberPackChoiceNodeA": {
       "name": "ProgressionSkuUberPackChoiceNodeA",
+      "marketName": "",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -108951,6 +109033,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterCardPackNode": {
       "name": "ProgressionSkuWinterCardPackNode",
+      "marketName": "/Keystone/Language/Progression/WinterCardPackOne",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -108966,6 +109049,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionWinterCardPack": {
       "name": "ProgressionWinterCardPack",
+      "marketName": "/Keystone/Language/Progression/WinterCardPackOne",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -109310,6 +109394,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionWinterUberPack": {
       "name": "ProgressionWinterUberPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionWinterUberPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -109420,6 +109505,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/StartingChampPackChoiceNode": {
       "name": "StartingChampPackChoiceNode",
+      "marketName": "/Keystone/Language/Progression/GenericChoice",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -109439,6 +109525,7 @@
     },
     "/Keystone/Skus/GamePieces/BristleGamePieceA": {
       "name": "BristleGamePieceA",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109448,10 +109535,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/GamePieces/BristleGamePieceB": {
       "name": "BristleGamePieceB",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109461,10 +109554,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+        "levels": 1,
+        "requires": 1
+      }
     },
     "/Keystone/Skus/GamePieces/BristleGamePieceC": {
       "name": "BristleGamePieceC",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109474,10 +109573,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+        "levels": 1,
+        "requires": 2
+      }
     },
     "/Keystone/Skus/GamePieces/BristleGamePieceD": {
       "name": "BristleGamePieceD",
+      "marketName": "/Keystone/Language/Market/BristlePlatinum",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109487,10 +109592,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+        "levels": 1,
+        "requires": 3
+      }
     },
     "/Keystone/Skus/GamePieces/BristleGamePieceE": {
       "name": "BristleGamePieceE",
+      "marketName": "/Keystone/Language/Market/BristleEmerald",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109500,10 +109611,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+        "levels": 1,
+        "requires": 4
+      }
     },
     "/Keystone/Skus/GamePieces/BristleGamePieceF": {
       "name": "BristleGamePieceF",
+      "marketName": "/Keystone/Language/Market/BristleRuby",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109513,10 +109630,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Bristle/Character/BristleBarkWall",
+        "levels": 1,
+        "requires": 5
+      }
     },
     "/Keystone/Skus/GamePieces/NauticaGamePieceA": {
       "name": "NauticaGamePieceA",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109526,10 +109649,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/GamePieces/NauticaGamePieceB": {
       "name": "NauticaGamePieceB",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109539,10 +109668,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+        "levels": 1,
+        "requires": 1
+      }
     },
     "/Keystone/Skus/GamePieces/NauticaGamePieceC": {
       "name": "NauticaGamePieceC",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109552,10 +109687,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+        "levels": 1,
+        "requires": 2
+      }
     },
     "/Keystone/Skus/GamePieces/NauticaGamePieceD": {
       "name": "NauticaGamePieceD",
+      "marketName": "/Keystone/Language/Market/NauticaPlatinum",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109565,10 +109706,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+        "levels": 1,
+        "requires": 3
+      }
     },
     "/Keystone/Skus/GamePieces/NauticaGamePieceE": {
       "name": "NauticaGamePieceE",
+      "marketName": "/Keystone/Language/Market/NauticaEmerald",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109578,10 +109725,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+        "levels": 1,
+        "requires": 4
+      }
     },
     "/Keystone/Skus/GamePieces/NauticaGamePieceF": {
       "name": "NauticaGamePieceF",
+      "marketName": "/Keystone/Language/Market/NauticaRuby",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109591,10 +109744,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Nautica/Character/NauticaSeaStar",
+        "levels": 1,
+        "requires": 5
+      }
     },
     "/Keystone/Skus/GamePieces/NiiaGamePieceA": {
       "name": "NiiaGamePieceA",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109604,10 +109763,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/GamePieces/NiiaGamePieceB": {
       "name": "NiiaGamePieceB",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109617,10 +109782,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "levels": 1,
+        "requires": 1
+      }
     },
     "/Keystone/Skus/GamePieces/NiiaGamePieceC": {
       "name": "NiiaGamePieceC",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109630,10 +109801,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "levels": 1,
+        "requires": 2
+      }
     },
     "/Keystone/Skus/GamePieces/NiiaGamePieceD": {
       "name": "NiiaGamePieceD",
+      "marketName": "/Keystone/Language/Market/NiiaPlatinum",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109643,10 +109820,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "levels": 1,
+        "requires": 3
+      }
     },
     "/Keystone/Skus/GamePieces/NiiaGamePieceE": {
       "name": "NiiaGamePieceE",
+      "marketName": "/Keystone/Language/Market/NiiaEmerald",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109656,10 +109839,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "levels": 1,
+        "requires": 4
+      }
     },
     "/Keystone/Skus/GamePieces/NiiaGamePieceF": {
       "name": "NiiaGamePieceF",
+      "marketName": "/Keystone/Language/Market/NiiaRuby",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109669,10 +109858,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Niia/Character/NiiaHuntersTrap",
+        "levels": 1,
+        "requires": 5
+      }
     },
     "/Keystone/Skus/GamePieces/RayGamePieceA": {
       "name": "RayGamePieceA",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109682,10 +109877,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/GamePieces/RayGamePieceB": {
       "name": "RayGamePieceB",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109695,10 +109896,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "levels": 1,
+        "requires": 1
+      }
     },
     "/Keystone/Skus/GamePieces/RayGamePieceC": {
       "name": "RayGamePieceC",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109708,10 +109915,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "levels": 1,
+        "requires": 2
+      }
     },
     "/Keystone/Skus/GamePieces/RayGamePieceD": {
       "name": "RayGamePieceD",
+      "marketName": "/Keystone/Language/Market/RayPlatinum",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109721,10 +109934,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "levels": 1,
+        "requires": 3
+      }
     },
     "/Keystone/Skus/GamePieces/RayGamePieceE": {
       "name": "RayGamePieceE",
+      "marketName": "/Keystone/Language/Market/RayEmerald",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109734,10 +109953,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "levels": 1,
+        "requires": 4
+      }
     },
     "/Keystone/Skus/GamePieces/RayGamePieceF": {
       "name": "RayGamePieceF",
+      "marketName": "/Keystone/Language/Market/RayRuby",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109747,10 +109972,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Ray/Character/RayPulseTurret",
+        "levels": 1,
+        "requires": 5
+      }
     },
     "/Keystone/Skus/GamePieces/RevenantGamePieceA": {
       "name": "RevenantGamePieceA",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109760,10 +109991,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/GamePieces/RevenantGamePieceB": {
       "name": "RevenantGamePieceB",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109773,10 +110010,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+        "levels": 1,
+        "requires": 1
+      }
     },
     "/Keystone/Skus/GamePieces/RevenantGamePieceC": {
       "name": "RevenantGamePieceC",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109786,10 +110029,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+        "levels": 1,
+        "requires": 2
+      }
     },
     "/Keystone/Skus/GamePieces/RevenantGamePieceD": {
       "name": "RevenantGamePieceD",
+      "marketName": "/Keystone/Language/Market/RevenantPlatinum",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109799,10 +110048,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+        "levels": 1,
+        "requires": 3
+      }
     },
     "/Keystone/Skus/GamePieces/RevenantGamePieceE": {
       "name": "RevenantGamePieceE",
+      "marketName": "/Keystone/Language/Market/RevenantEmerald",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109812,10 +110067,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+        "levels": 1,
+        "requires": 4
+      }
     },
     "/Keystone/Skus/GamePieces/RevenantGamePieceF": {
       "name": "RevenantGamePieceF",
+      "marketName": "/Keystone/Language/Market/RevenantRuby",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109825,10 +110086,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Revenant/Character/RevenantHavocBag",
+        "levels": 1,
+        "requires": 5
+      }
     },
     "/Keystone/Skus/GamePieces/WinterGamePieceA": {
       "name": "WinterGamePieceA",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109838,10 +110105,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "levels": 1,
+        "requires": 0
+      }
     },
     "/Keystone/Skus/GamePieces/WinterGamePieceB": {
       "name": "WinterGamePieceB",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109851,10 +110124,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "levels": 1,
+        "requires": 1
+      }
     },
     "/Keystone/Skus/GamePieces/WinterGamePieceC": {
       "name": "WinterGamePieceC",
+      "marketName": "/Keystone/Language/Market/GamePieceUpgrade",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109864,10 +110143,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "levels": 1,
+        "requires": 2
+      }
     },
     "/Keystone/Skus/GamePieces/WinterGamePieceD": {
       "name": "WinterGamePieceD",
+      "marketName": "/Keystone/Language/Market/WinterPlatinum",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109877,10 +110162,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "levels": 1,
+        "requires": 3
+      }
     },
     "/Keystone/Skus/GamePieces/WinterGamePieceE": {
       "name": "WinterGamePieceE",
+      "marketName": "/Keystone/Language/Market/WinterEmerald",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109890,10 +110181,16 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "levels": 1,
+        "requires": 4
+      }
     },
     "/Keystone/Skus/GamePieces/WinterGamePieceF": {
       "name": "WinterGamePieceF",
+      "marketName": "/Keystone/Language/Market/WinterRuby",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -109903,16 +110200,24 @@
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
-      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive"
+      "substitute": "/Keystone/Skus/CardPacks/CardPackProgressionFive",
+      "pieceLevel": {
+        "character": "/Keystone/CardSet/Winter/Character/WinterHealthSerum",
+        "levels": 1,
+        "requires": 5
+      }
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuGamePiece": {
       "name": "ProgressionSkuGamePiece",
+      "marketName": "Winter Bronze Game Piece",
       "unique": false,
       "choice": 0,
       "choices": [],
       "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/GamePieces/WinterGamePieceA"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -109920,6 +110225,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuGoldGamePieceChoice": {
       "name": "ProgressionSkuGoldGamePieceChoice",
+      "marketName": "Gold Game Piece",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -109939,6 +110245,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuSilveGamePieceChoice": {
       "name": "ProgressionSkuSilveGamePieceChoice",
+      "marketName": "Silver Game Piece",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -109958,6 +110265,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterBronzeGamePiece": {
       "name": "ProgressionSkuWinterBronzeGamePiece",
+      "marketName": "Bronze Game Piece",
       "unique": false,
       "choice": 1,
       "choices": [
@@ -109977,12 +110285,15 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterGoldGamePiece": {
       "name": "ProgressionSkuWinterGoldGamePiece",
+      "marketName": "Winter Gold Game Piece",
       "unique": false,
       "choice": 0,
       "choices": [],
       "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/GamePieces/WinterGamePieceC"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -109990,12 +110301,15 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionSkuWinterSilverGamePiece": {
       "name": "ProgressionSkuWinterSilverGamePiece",
+      "marketName": "Winter Silver Game Piece",
       "unique": false,
       "choice": 0,
       "choices": [],
       "items": [],
       "decks": [],
-      "packs": [],
+      "packs": [
+        "/Keystone/Skus/GamePieces/WinterGamePieceB"
+      ],
       "random": [],
       "gameCredits": 0,
       "levelUps": 0,
@@ -110003,6 +110317,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionBristleSapWall": {
       "name": "MarketChampionBristleSapWall",
+      "marketName": "/Keystone/Language/Characters/BristleSapShield",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110021,6 +110336,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionBristleTest": {
       "name": "MarketChampionBristleTest",
+      "marketName": "BristleTest",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -110257,6 +110573,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionBristleVineCage": {
       "name": "MarketChampionBristleVineCage",
+      "marketName": "/Keystone/Language/Characters/BristleVineCage",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110275,6 +110592,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionHealerTest": {
       "name": "MarketChampionHealerTest",
+      "marketName": "Healer Test",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -110293,6 +110611,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionNauticaOctopus": {
       "name": "MarketChampionNauticaOctopus",
+      "marketName": "/Keystone/Language/Characters/NauticaOctopus",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110311,6 +110630,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionNauticaSwordfish": {
       "name": "MarketChampionNauticaSwordfish",
+      "marketName": "/Keystone/Language/Characters/NauticaSwordfish",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110329,6 +110649,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionNiiaSpiritTrap": {
       "name": "MarketChampionNiiaSpiritTrap",
+      "marketName": "/Keystone/Language/Characters/NiiaSpiritTrap",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110347,6 +110668,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionNiiaVisionWard": {
       "name": "MarketChampionNiiaVisionWard",
+      "marketName": "/Keystone/Language/Characters/NiiaVisionWard",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110365,6 +110687,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionRayHealStation": {
       "name": "MarketChampionRayHealStation",
+      "marketName": "/Keystone/Language/Characters/HealStationRay",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110383,6 +110706,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionRayPhaseWalk": {
       "name": "MarketChampionRayPhaseWalk",
+      "marketName": "/Keystone/Language/Characters/RayPhaseWalk",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110401,6 +110725,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionRayProto": {
       "name": "MarketChampionRayProto",
+      "marketName": "/Keystone/Language/Characters/RayProtoTurret",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110419,6 +110744,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionRevenantHavocBag": {
       "name": "MarketChampionRevenantHavocBag",
+      "marketName": "/Keystone/Language/Characters/RevenantHavocBag",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -110437,6 +110763,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionRevenantMeatBag": {
       "name": "MarketChampionRevenantMeatBag",
+      "marketName": "/Keystone/Language/Characters/RevenantMeatBag",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110455,6 +110782,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionRevenantSmogBag": {
       "name": "MarketChampionRevenantSmogBag",
+      "marketName": "/Keystone/Language/Characters/RevenantSmogBag",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110473,6 +110801,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionWinterRaidBeacon": {
       "name": "MarketChampionWinterRaidBeacon",
+      "marketName": "/Keystone/Language/Characters/WinterRaidBeacon",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110491,6 +110820,7 @@
     },
     "/Keystone/Skus/Champions/MarketChampionWinterWhiteNoise": {
       "name": "MarketChampionWinterWhiteNoise",
+      "marketName": "/Keystone/Language/Characters/WinterWhiteNoise",
       "unique": true,
       "choice": 0,
       "choices": [],
@@ -110509,6 +110839,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionWinterChampOne": {
       "name": "ProgressionWinterChampOne",
+      "marketName": "/Keystone/Language/Progression/WinterChampPackOne",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -110543,6 +110874,7 @@
     },
     "/Keystone/Skus/CardPacks/CardPackAlpha": {
       "name": "CardPackAlpha",
+      "marketName": "Alpha Card Pack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -112627,6 +112959,7 @@
     },
     "/Keystone/Skus/CardPacks/CardPackProgressionFive": {
       "name": "CardPackProgressionFive",
+      "marketName": "/Keystone/Language/Market/ProgressionPack5CardsCommonPlus",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -114711,6 +115044,7 @@
     },
     "/Keystone/Skus/CardPacks/CreepyMonsterCardPack": {
       "name": "CreepyMonsterCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionCreepyMonsterCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -115567,6 +115901,7 @@
     },
     "/Keystone/Skus/CardPacks/CreepyMonsterLCardPack": {
       "name": "CreepyMonsterLCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionCreepyMonsterLCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -116551,6 +116886,7 @@
     },
     "/Keystone/Skus/CardPacks/MarketCardPackFive": {
       "name": "MarketCardPackFive",
+      "marketName": "/Keystone/Language/Market/MarketCardPack5CPlus",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -118635,6 +118971,7 @@
     },
     "/Keystone/Skus/CardPacks/RevenantCardPack": {
       "name": "RevenantCardPack",
+      "marketName": "/Keystone/Language/Progression/RevenantCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -118999,6 +119336,7 @@
     },
     "/Keystone/Skus/CardPacks/RevenantLCardPack": {
       "name": "RevenantLCardPack",
+      "marketName": "/Keystone/Language/Progression/LegendaryRevenantCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -119363,6 +119701,7 @@
     },
     "/Keystone/Skus/CardPacks/SuperHeroCardPack": {
       "name": "SuperHeroCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionSuperHeroCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -119647,6 +119986,7 @@
     },
     "/Keystone/Skus/CardPacks/SuperHeroLCardPack": {
       "name": "SuperHeroLCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionSuperHeroLCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -119931,6 +120271,7 @@
     },
     "/Keystone/Skus/CardPacks/SuperScienceCardPack": {
       "name": "SuperScienceCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionSuperScienceCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -120899,6 +121240,7 @@
     },
     "/Keystone/Skus/CardPacks/SuperScienceLCardPack": {
       "name": "SuperScienceLCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionSuperScienceLCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -121923,6 +122265,7 @@
     },
     "/Keystone/Skus/CardPacks/ThrillingWesternCardPack": {
       "name": "ThrillingWesternCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionThrillingWesternCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -122475,6 +122818,7 @@
     },
     "/Keystone/Skus/CardPacks/ThrillingWesternLCardPack": {
       "name": "ThrillingWesternLCardPack",
+      "marketName": "/Keystone/Language/Progression/ProgressionThrillingWesternLCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -123059,6 +123403,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionWinterCardPackOne": {
       "name": "ProgressionWinterCardPackOne",
+      "marketName": "/Keystone/Language/Progression/WinterCardPackOne",
       "unique": false,
       "choice": 0,
       "choices": [],
@@ -123093,6 +123438,7 @@
     },
     "/Keystone/Skus/ProgressionRewards/ProgressionWinterLegendaryCardPack": {
       "name": "ProgressionWinterLegendaryCardPack",
+      "marketName": "/Keystone/Language/Progression/LegendaryWinterCardPack",
       "unique": false,
       "choice": 0,
       "choices": [],
