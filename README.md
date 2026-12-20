@@ -1,45 +1,37 @@
 # KeyternalsServer
 
-A private server for The Amazing Eternals. Use it with [keyternals-dll](https://github.com/battlearmorambassador/keyternals-dll).
+A private server for The Amazing Eternals.
+[keyternals-dll](https://github.com/battlearmorambassador/keyternals-dll) is required to be present next to the game's exe.
 
-Online multiplayer is not supported yet.
+Comes with NRS and IRC bundled in `static/keyternals-multiplayer.exe`. You can check its source [here](https://github.com/battlearmorambassador/keyternals-multiplayer) and build it yourself if you do not trust it.
 
-## Requirements
-
-- [Node.js](https://nodejs.org/) 22.6 or newer
-- An internet connection on first start, to download MongoDB (about 100 MB, cached in `node_modules/.cache`)
+Requires [Node.js](https://nodejs.org/) 22.6 or newer.
 
 ## Start
 
 Windows: run `UPDATE AND START SERVER.bat`.
 
 Other systems:
-
 ```
 npm install --omit=optional
 npm start
 ```
 
+Open http://127.0.0.1:8780/ for the WebUI. Log in with the email and password you use in game.
+
+## Config
+
 On first start `config-vanilla.json` is copied to `config.json`. The server listens on port 8780. Player data is stored in `database/` and logs in `logs/`.
 
-Open http://127.0.0.1:8780/ for the web page. Log in with the email and password you use in the game.
-
-## Configuration
-
-`config.json`:
-
-| Key | Default | Meaning |
-| --- | --- | --- |
-| database | `{ "engine": "MongoDB 7.0", "dbPath": "./database" }` | Built-in MongoDB, or a `mongodb://` connection string to use your own |
-| bindAddress | 0.0.0.0 | Address to listen on |
-| httpPort | 8780 | HTTP port, must match `Port` in the DLL's ini |
-| myAddress | 127.0.0.1 | Address given to the game for other services |
-| autoCreateAccount | true | Create an account on first login |
-| logRequestBodies | false | Log request bodies (includes login details) |
-| startingGameCredits | 0 | Game credits for new accounts |
-| infiniteGameCredits | false | Purchases cost nothing |
-
-With the default `bindAddress`, other machines on your network can reach the server and create accounts. Set it to `127.0.0.1` to keep it local.
+- `database`: a `mongodb://` string to use your own MongoDB instead of the built-in one.
+- `bindAddress`: `127.0.0.1` to keep the server local.
+- `httpPort`: must match `Port` in the DLL's ini.
+- `myAddress` and `nrsPort`: multiplayer server addresses.
+- `multiplayerExecutable`: empty to run the multiplayer server yourself.
+- `autoCreateAccount`: create an account on first login.
+- `logRequestBodies`: log request bodies, login details included.
+- `startingGameCredits`: base credits for new accounts.
+- `infiniteGameCredits`: purchases are free.
 
 ## Intro video
 

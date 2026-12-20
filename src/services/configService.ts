@@ -7,6 +7,7 @@ export interface IConfig {
     httpPort: number;
     myAddress: string;
     nrsPort: number; // the game binds 4950 itself
+    multiplayerExecutable: string;
     autoCreateAccount: boolean;
     logRequestBodies: boolean;
     startingGameCredits: number;
@@ -21,6 +22,7 @@ export const config: IConfig = {
     httpPort: 8780,
     myAddress: "127.0.0.1",
     nrsPort: 4970,
+    multiplayerExecutable: "static/keyternals-multiplayer.exe",
     autoCreateAccount: true,
     logRequestBodies: false,
     startingGameCredits: 0,

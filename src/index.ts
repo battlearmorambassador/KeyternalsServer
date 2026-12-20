@@ -9,6 +9,7 @@ loadConfig();
 
 const { logger } = await import("./utils/logger.ts");
 const { app } = await import("./app.ts");
+const { startMultiplayer } = await import("./services/multiplayerService.ts");
 
 let mongodUri = config.database;
 if (typeof mongodUri != "string") {
@@ -42,4 +43,5 @@ http.createServer(app).listen(config.httpPort, config.bindAddress, () => {
     logger.info(`Server started on ${config.bindAddress}:${config.httpPort}`);
     logger.info(`Access the WebUI in your browser at http://localhost${config.httpPort == 80 ? "" : `:${config.httpPort}`}`);
     logger.info(`Using config: ${configPath}`);
+    startMultiplayer();
 });
